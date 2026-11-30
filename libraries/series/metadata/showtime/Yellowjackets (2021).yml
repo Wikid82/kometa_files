@@ -1,11 +1,15 @@
 metadata:
 
-  117488: # TMDB id for Yellowjackets. Set by Praythea on MediUX. https://mediux.pro/sets/2361
-    url_poster: https://api.mediux.pro/assets/11521f0f-bdc2-47af-96b9-fe04db1be41c
+  117488: # TMDB id for Yellowjackets. Set by JourneyOver on MediUX. https://mediux.pro/sets/63697
+    url_poster: https://api.mediux.pro/assets/0387a82a-0661-42d8-9fe4-14b20baec7e7
     seasons:
+      0:
+        url_poster: https://api.mediux.pro/assets/dff8b34b-c3ec-4988-83cc-fc50844cfd75
       1:
-        url_poster: https://api.mediux.pro/assets/69765822-cfb4-4029-b0fd-de9bec1ea04c
+        url_poster: https://api.mediux.pro/assets/fa71aaf0-a917-4d40-ac8c-62d4ad01835d
       2:
-        url_poster: https://api.mediux.pro/assets/81e64f99-e957-4ce9-a333-2886b85ba5b8
+        url_poster: https://api.mediux.pro/assets/849ac14a-7cdd-48f4-b0f2-e25ae96b424f
       3:
-        url_poster: https://api.mediux.pro/assets/7ec4d1c7-9470-49af-b6ad-48863f919e7f
+        url_poster: https://api.mediux.pro/assets/bce92268-6457-43ff-9d3a-f17055090f1a
+      4:
+        url_poster: https://api.mediux.pro/assets/d756b6d9-7e58-46c0-9f1b-1aec49fdda8d
