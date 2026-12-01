@@ -1,0 +1,11 @@
+metadata:
+
+  103768: # TMDB id for Sweet Tooth. Set by JourneyOver on MediUX. https://mediux.pro/sets/60159
+    url_poster: https://api.mediux.pro/assets/f06d8d41-64e4-4a70-b544-170539cc42b1
+    seasons:
+      1:
+        url_poster: https://api.mediux.pro/assets/4beb8be3-925d-47cd-a6cd-bdaa029f61a0
+      2:
+        url_poster: https://api.mediux.pro/assets/fdf7fb8a-ab61-438b-90b8-73641c2db48f
+      3:
+        url_poster: https://api.mediux.pro/assets/4607b0c3-6eff-4709-9b9e-3dd7c457c0b8
