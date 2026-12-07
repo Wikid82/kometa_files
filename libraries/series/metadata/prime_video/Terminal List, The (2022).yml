@@ -1,6 +1,6 @@
 metadata:
 
-  399917: # TVDB id for The Terminal List. Set by JourneyOver on MediUX. https://mediux.pro/sets/61221
+  tt11743610: # IMDB id for The Terminal List. Set by JourneyOver on MediUX. https://mediux.pro/sets/61221 (TMDb 120911)
     url_poster: https://api.mediux.pro/assets/c4620aad-527c-4d5e-913f-073023b27e4c
     seasons:
       1:
@@ -10,7 +10,7 @@ metadata:
 
 
 
-  464185: # TVDB id for The Terminal List: Dark Wolf. Set by Pejamas on MediUX. https://mediux.pro/sets/36476
+  tt26576161: # IMDB id for The Terminal List: Dark Wolf. Set by Pejamas on MediUX. https://mediux.pro/sets/36476 (TMDb 219760)
     url_poster: https://api.mediux.pro/assets/d4b25dd0-a02c-4ac8-9b61-3716e2cecf6f
     seasons:
       1:

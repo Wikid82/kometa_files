@@ -1,6 +1,6 @@
 metadata:
 
-  71912: # TMDB id for The Witcher. Set by fwlolx on MediUX. https://mediux.pro/sets/39216
+  tt5180504: # IMDB id for The Witcher. Set by fwlolx on MediUX. https://mediux.pro/sets/39216 (TMDb 71912)
     url_poster: https://api.mediux.pro/assets/3d3da8f9-9744-4287-ac17-661a62ec8287
     seasons:
       1:
@@ -14,7 +14,7 @@ metadata:
 
 
 
-  399987: # TMDB id for The Witcher: Blood Origin. Set by fwlolx on MediUX. https://mediux.pro/sets/39217
+  tt12785720: # IMDB id for The Witcher: Blood Origin. Set by fwlolx on MediUX. https://mediux.pro/sets/39217 (TMDb 106541)
     url_poster: https://api.mediux.pro/assets/ce16cc7e-5c61-4b17-b42a-adc03fc7b011
     seasons:
       1:

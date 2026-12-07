@@ -1,6 +1,6 @@
 metadata:
 
-  76479: # TMDB id for The Boys. Set by Pejamas on MediUX. https://mediux.pro/sets/13526
+  tt1190634: # IMDB id for The Boys. Set by Pejamas on MediUX. https://mediux.pro/sets/13526 (TMDb 76479)
     url_poster: https://api.mediux.pro/assets/d829cb52-15f7-4475-86ff-c71e34c80a38
     seasons:
       0:
@@ -17,7 +17,7 @@ metadata:
         url_poster: https://api.mediux.pro/assets/ac4da11b-9658-4d4f-b7fa-305d78c211c9
 
 
-  205715: # TMDB id for Gen V. Set by Pejamas on MediUX. https://mediux.pro/sets/2446
+  tt13159924: # IMDB id for Gen V. Set by Pejamas on MediUX. https://mediux.pro/sets/2446 (TMDb 205715)
     url_poster: https://api.mediux.pro/assets/142ceb75-8507-41e0-9d39-023ad4feaa89
     seasons:
       1:

@@ -1,6 +1,6 @@
 metadata:
 
-  61889: # TMDB id for Marvel's Daredevil. Set by Pejamas on MediUX. https://mediux.pro/sets/3035
+  tt3322312: # IMDB id for Marvel's Daredevil. Set by Pejamas on MediUX. https://mediux.pro/sets/3035 (TMDb 61889)
     url_poster: https://api.mediux.pro/assets/102e6059-2e75-42f8-afcf-69dc0ead4093
     seasons:
       1:
@@ -12,7 +12,7 @@ metadata:
 
 
 
-  38472: # TMDB id for Marvel's Jessica Jones. Set by Pejamas on MediUX. https://mediux.pro/sets/3041
+  tt2357547: # IMDB id for Marvel's Jessica Jones. Set by Pejamas on MediUX. https://mediux.pro/sets/3041 (TMDb 38472)
     url_poster: https://api.mediux.pro/assets/e04361b0-1919-4792-9774-8129d1e099bb
     seasons:
       1:
@@ -24,7 +24,7 @@ metadata:
 
 
 
-  62126: # TMDB id for Marvel's Luke Cage. Set by Pejamas on MediUX. https://mediux.pro/sets/3042
+  tt3322314: # IMDB id for Marvel's Luke Cage. Set by Pejamas on MediUX. https://mediux.pro/sets/3042 (TMDb 62126)
     url_poster: https://api.mediux.pro/assets/2bb061af-d27f-45cb-853c-fa31220df600
     seasons:
       1:
@@ -34,7 +34,7 @@ metadata:
 
 
 
-  62127: # TMDB id for Marvel's Iron Fist. Set by Pejamas on MediUX. https://mediux.pro/sets/3039
+  tt3322310: # IMDB id for Marvel's Iron Fist. Set by Pejamas on MediUX. https://mediux.pro/sets/3039 (TMDb 62127)
     url_poster: https://api.mediux.pro/assets/bbcf65c7-8ab2-47da-b210-b1ae84e85cfc
     seasons:
       1:
@@ -44,7 +44,7 @@ metadata:
 
 
 
-  67178: # TMDB id for Marvel's The Punisher. Set by Pejamas on MediUX. https://mediux.pro/sets/3044
+  tt5675620: # IMDB id for Marvel's The Punisher. Set by Pejamas on MediUX. https://mediux.pro/sets/3044 (TMDb 67178)
     url_poster: https://api.mediux.pro/assets/a2379f42-f01f-4339-8774-9db50b41fe1f
     seasons:
       1:
@@ -54,7 +54,7 @@ metadata:
 
 
 
-  62285: # TMDB id for Marvel's The Defenders. Set by Pejamas on MediUX. https://mediux.pro/sets/3047
+  tt4230076: # IMDB id for Marvel's The Defenders. Set by Pejamas on MediUX. https://mediux.pro/sets/3047 (TMDb 62285)
     url_poster: https://api.mediux.pro/assets/a32275a9-1d14-468c-8ecd-d6ece18d80e2
     seasons:
       1:
