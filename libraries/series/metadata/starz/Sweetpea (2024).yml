@@ -1,7 +1,9 @@
 metadata:
 
-  218347: # TMDB id for Sweetpea. Set by Pejamas on MediUX. https://mediux.pro/sets/26805
-    url_poster: https://api.mediux.pro/assets/800fddbc-32d7-460a-822e-846c4597e176
+  218347: # TMDB id for Sweetpea. Set by JourneyOver on MediUX. https://mediux.pro/sets/63701
+    url_poster: https://api.mediux.pro/assets/45c33776-dc50-4ade-97cd-d2e1f3059844
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/90175031-b012-4c36-ab24-c5f3c844fbfc
+        url_poster: https://api.mediux.pro/assets/fbf194c3-c4eb-4f8a-a2d8-75fdf2751b62
+      2:
+        url_poster: https://api.mediux.pro/assets/3f87fc52-916a-4ac6-803c-8e88154fb1f3
