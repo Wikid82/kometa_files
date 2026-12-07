@@ -1,0 +1,14 @@
+metadata:
+
+  2490: # TMDB id for The IT Crowd. Set by Pejamas on MediUX. https://mediux.pro/sets/31737
+    url_poster: https://api.mediux.pro/assets/8fe0a8e4-201b-47f8-8b32-685245e7b7e0
+    seasons:
+      0:
+        url_poster: https://api.mediux.pro/assets/cc958784-380d-4ff1-b816-8da302c7e797
+      1:
+        url_poster: https://api.mediux.pro/assets/1734fe71-7c7e-40f4-b35e-2cb0e92d23fe
+      2:
+        url_poster: https://api.mediux.pro/assets/8d95fa87-248f-4bdd-a9c4-4bdfa91d9a45
+      3:
+        url_poster: https://api.mediux.pro/assets/d20b9208-b120-4dc4-bfc3-4f6335ee0901
+        
