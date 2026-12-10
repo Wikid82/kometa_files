@@ -1,0 +1,7 @@
+---
+collections:
+  Prometheus Collection:
+    collection_mode: hide_items
+    collection_order: release
+    tmdb_collection_details: https://www.themoviedb.org/collection/135416-prometheus-collection
+    url_poster: https://img.mediux.io/assets/original/1f51545f-e95a-4fd4-93f4-1d617f811bda.jpg # Prometheus Collection poster by Pejamas on MediUX. https://mediux.io/sets/11182
