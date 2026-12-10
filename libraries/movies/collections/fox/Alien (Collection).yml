@@ -1,0 +1,7 @@
+---
+collections:
+  Alien Anthology Collection:
+    collection_mode: hide_items
+    collection_order: release
+    tmdb_list_details: https://www.themoviedb.org/list/8542943-alien-franchise
+    url_poster: https://img.mediux.io/assets/original/2b6914ca-49b6-4ab6-af0a-b9b94464e5da.jpg # Alien Anthology Collection poster by Pejamas on MediUX. https://mediux.pro/boxsets/525
