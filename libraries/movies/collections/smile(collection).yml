@@ -3,5 +3,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/1100788-smile-collection
-    url_background: https://api.mediux.pro/assets/ebaccb8e-8e8d-43fe-91b2-336e379ecd4d
-    url_poster: https://api.mediux.pro/assets/ced07c30-0512-49f0-8b7f-d49085906543
+    url_background: https://img.mediux.io/assets/original/ebaccb8e-8e8d-43fe-91b2-336e379ecd4d.jpg
+    url_poster: https://img.mediux.io/assets/original/ced07c30-0512-49f0-8b7f-d49085906543.jpg

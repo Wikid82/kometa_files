@@ -1,7 +1,7 @@
 metadata:
 
-  tt10857164: # IMDB id for Ms. Marvel. Set by Pejamas on MediUX. https://mediux.pro/sets/3113 (TMDb 92782)
-    url_poster: https://api.mediux.pro/assets/0f46f2b1-da84-44b8-9d11-3ceb90a93a2e
+  tt10857164: # IMDB id for Ms. Marvel. Set by Pejamas on MediUX. https://mediux.io/sets/3113 (TMDb 92782)
+    url_poster: https://img.mediux.io/assets/original/0f46f2b1-da84-44b8-9d11-3ceb90a93a2e.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/f5ccd40e-1d76-47b2-bfc9-af8466684eec
+        url_poster: https://img.mediux.io/assets/original/f5ccd40e-1d76-47b2-bfc9-af8466684eec.jpg

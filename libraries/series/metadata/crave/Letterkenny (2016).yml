@@ -1,31 +1,31 @@
 metadata:
 
-  tt4647692: # IMDB id for Letterkenny. Set by Pejamas on MediUX. https://mediux.pro/sets/2471 (TMDb 65798)
-    url_poster: https://api.mediux.pro/assets/cfd6748c-683a-467a-9c9e-a0a48afe2b4a
+  tt4647692: # IMDB id for Letterkenny. Set by Pejamas on MediUX. https://mediux.io/sets/2471 (TMDb 65798)
+    url_poster: https://img.mediux.io/assets/original/cfd6748c-683a-467a-9c9e-a0a48afe2b4a.jpg
     seasons:
       0:
-        url_poster: https://api.mediux.pro/assets/8cd45d7a-c327-4e67-a14e-1e6a407f7e55
+        url_poster: https://img.mediux.io/assets/original/8cd45d7a-c327-4e67-a14e-1e6a407f7e55.jpg
       1:
-        url_poster: https://api.mediux.pro/assets/e1310d8f-6980-4f48-a652-b8dd77b581af
+        url_poster: https://img.mediux.io/assets/original/e1310d8f-6980-4f48-a652-b8dd77b581af.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/833f7093-ee3e-4d73-9bb3-8075d18b3c2d
+        url_poster: https://img.mediux.io/assets/original/833f7093-ee3e-4d73-9bb3-8075d18b3c2d.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/1e86f9f3-4535-4607-9137-029ee1c218cc
+        url_poster: https://img.mediux.io/assets/original/1e86f9f3-4535-4607-9137-029ee1c218cc.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/485fad54-754c-4111-91de-528d2c4da264
+        url_poster: https://img.mediux.io/assets/original/485fad54-754c-4111-91de-528d2c4da264.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/61a7f9b4-140c-4675-9f9c-898d1dfbd4e9
+        url_poster: https://img.mediux.io/assets/original/61a7f9b4-140c-4675-9f9c-898d1dfbd4e9.jpg
       6:
-        url_poster: https://api.mediux.pro/assets/1948a89c-4cc3-4c5e-954d-46e81d9ce1fe
+        url_poster: https://img.mediux.io/assets/original/1948a89c-4cc3-4c5e-954d-46e81d9ce1fe.jpg
       7:
-        url_poster: https://api.mediux.pro/assets/96033141-1936-49a7-affd-16a6ce981c68
+        url_poster: https://img.mediux.io/assets/original/96033141-1936-49a7-affd-16a6ce981c68.jpg
       8:
-        url_poster: https://api.mediux.pro/assets/50d80f5b-f64c-4076-b339-e2822da3eac6
+        url_poster: https://img.mediux.io/assets/original/50d80f5b-f64c-4076-b339-e2822da3eac6.jpg
       9:
-        url_poster: https://api.mediux.pro/assets/a0c0037d-3194-4570-aec2-0e56c82ee0b9
+        url_poster: https://img.mediux.io/assets/original/a0c0037d-3194-4570-aec2-0e56c82ee0b9.jpg
       10:
-        url_poster: https://api.mediux.pro/assets/78b24ff2-f61e-41de-bfaf-96abb78f8800
+        url_poster: https://img.mediux.io/assets/original/78b24ff2-f61e-41de-bfaf-96abb78f8800.jpg
       11:
-        url_poster: https://api.mediux.pro/assets/235c560f-fb66-489b-8199-8172e1fe979a
+        url_poster: https://img.mediux.io/assets/original/235c560f-fb66-489b-8199-8172e1fe979a.jpg
       12:
-        url_poster: https://api.mediux.pro/assets/1d151191-914c-4274-afaf-a91ceae86299
+        url_poster: https://img.mediux.io/assets/original/1d151191-914c-4274-afaf-a91ceae86299.jpg

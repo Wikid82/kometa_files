@@ -1,7 +1,7 @@
 metadata:
 
-  tt31974367: # IMDB id for The Beast in Me. Set by Pejamas on MediUX. https://mediux.pro/sets/39749 (TMDb 250504)
-    url_poster: https://api.mediux.pro/assets/4660105a-9d7a-475f-8821-9f0208937848
+  tt31974367: # IMDB id for The Beast in Me. Set by Pejamas on MediUX. https://mediux.io/sets/39749 (TMDb 250504)
+    url_poster: https://img.mediux.io/assets/original/4660105a-9d7a-475f-8821-9f0208937848.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/7c657c9e-9e97-468d-9aaa-3f9ea5b58793
+        url_poster: https://img.mediux.io/assets/original/7c657c9e-9e97-468d-9aaa-3f9ea5b58793.jpg

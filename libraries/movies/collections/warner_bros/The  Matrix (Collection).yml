@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543511-the-matrix
-    url_poster: https://api.mediux.pro/assets/a999a470-ae5e-4964-b67f-ce314400121a # Poster by Pejamas on MediUX. https://mediux.pro/sets/10702
+    url_poster: https://img.mediux.io/assets/original/a999a470-ae5e-4964-b67f-ce314400121a.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/10702

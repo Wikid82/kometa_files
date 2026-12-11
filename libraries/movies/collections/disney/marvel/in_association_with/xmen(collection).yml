@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543692-x-men-the-complete-fox-collection
-    url_poster: https://api.mediux.pro/assets/e917f886-2ee9-454b-896a-7238fafc3ece # Poster by Pejamas on MediUX. https://mediux.pro/sets/4765
+    url_poster: https://img.mediux.io/assets/original/e917f886-2ee9-454b-896a-7238fafc3ece.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/4765

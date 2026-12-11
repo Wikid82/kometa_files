@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/86066-despicable-me-collection
-    url_poster: https://api.mediux.pro/assets/90a3d267-7b58-4e5c-ba34-f9b2906f976c # Poster by Pejamas on MediUX. https://mediux.pro/sets/12312
+    url_poster: https://img.mediux.io/assets/original/90a3d267-7b58-4e5c-ba34-f9b2906f976c.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/12312

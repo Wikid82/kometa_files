@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/847029-the-old-guard-collection
-    url_poster: https://api.mediux.pro/assets/7ca96935-8626-4670-9b07-565e670d0a99 # Poster by Pejamas on MediUX. https://mediux.pro/sets/35045
+    url_poster: https://img.mediux.io/assets/original/7ca96935-8626-4670-9b07-565e670d0a99.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/35045

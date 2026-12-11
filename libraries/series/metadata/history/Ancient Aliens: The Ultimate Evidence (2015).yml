@@ -1,7 +1,7 @@
 metadata:
-  tt30985569: # IMDB id for Ancient Aliens - The Ultimate Evidence. Set by Wikid82 on MediUX. https://mediux.pro/sets/32280 (TMDb 203429)
-    url_poster: https://api.mediux.pro/assets/49195df2-b23e-4819-ad8b-382887326b55?foo=bar
-    url_background: https://api.mediux.pro/assets/888c7783-c986-41d2-b9d5-7a257f262525?foo=bar
+  tt30985569: # IMDB id for Ancient Aliens - The Ultimate Evidence. Set by Wikid82 on MediUX. https://mediux.io/sets/32280 (TMDb 203429)
+    url_poster: https://img.mediux.io/assets/original/49195df2-b23e-4819-ad8b-382887326b55.jpg
+    url_background: https://img.mediux.io/assets/original/888c7783-c986-41d2-b9d5-7a257f262525.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/02fa4f59-afd6-4393-92e2-4b6fadfe76fe?foo=bar2
+        url_poster: https://img.mediux.io/assets/original/02fa4f59-afd6-4393-92e2-4b6fadfe76fe.jpg

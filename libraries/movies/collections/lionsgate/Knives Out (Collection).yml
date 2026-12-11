@@ -4,5 +4,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/722971-knives-out-collection
-    url_poster: https://api.mediux.pro/assets/4549f0c5-b720-4f1f-8c50-da18b6360ca0
-    # Knives Out Collection Poster by Pejamas on MediUX. https://mediux.pro/sets/41211
+    url_poster: https://img.mediux.io/assets/original/4549f0c5-b720-4f1f-8c50-da18b6360ca0.jpg
+    # Knives Out Collection Poster by Pejamas on MediUX. https://mediux.io/sets/41211

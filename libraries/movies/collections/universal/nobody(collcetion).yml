@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/1129084-nobody-collection
-    url_poster: https://api.mediux.pro/assets/47365e7f-042c-445e-9e12-1df4e1ece310 # Poster by Pejamas on MediUX. https://mediux.pro/sets/36748
+    url_poster: https://img.mediux.io/assets/original/47365e7f-042c-445e-9e12-1df4e1ece310.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/36748

@@ -1,7 +1,7 @@
 metadata:
 
-  tt28013708: # IMDB id for Task. Set by Pejamas on MediUX. https://mediux.pro/sets/36691 (TMDb 228305)
-    url_poster: https://api.mediux.pro/assets/f2cdc1c3-4ba0-4d49-b5c7-a7bbc2f16a5d
+  tt28013708: # IMDB id for Task. Set by Pejamas on MediUX. https://mediux.io/sets/36691 (TMDb 228305)
+    url_poster: https://img.mediux.io/assets/original/f2cdc1c3-4ba0-4d49-b5c7-a7bbc2f16a5d.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/0c05cb9d-1151-4887-a2eb-bb19b11dd908
+        url_poster: https://img.mediux.io/assets/original/0c05cb9d-1151-4887-a2eb-bb19b11dd908.jpg

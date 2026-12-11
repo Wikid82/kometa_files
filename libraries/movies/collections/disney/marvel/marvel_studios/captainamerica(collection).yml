@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/131295-captain-america-collection
-    url_poster: https://api.mediux.pro/assets/b4f3ae32-5765-4be2-a31e-5441a0093ce8 # Poster by Pejamas on MediUX. https://mediux.pro/sets/3133
+    url_poster: https://img.mediux.io/assets/original/b4f3ae32-5765-4be2-a31e-5441a0093ce8.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3133

@@ -1,9 +1,9 @@
 metadata:
 
-  tt30459041: # IMDB id for Your Friends & Neighbors. Set by Pejamas on MediUX. https://mediux.pro/sets/31501 (TMDb 241609)
-    url_poster: https://api.mediux.pro/assets/a6cca253-be51-4517-9069-9c9a27cd5ecd
+  tt30459041: # IMDB id for Your Friends & Neighbors. Set by Pejamas on MediUX. https://mediux.io/sets/31501 (TMDb 241609)
+    url_poster: https://img.mediux.io/assets/original/a6cca253-be51-4517-9069-9c9a27cd5ecd.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/daf9f90a-678d-4e87-8fcf-929ee6f63d6d
+        url_poster: https://img.mediux.io/assets/original/daf9f90a-678d-4e87-8fcf-929ee6f63d6d.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/c6097023-231a-4bd5-987a-7f5f250fbe32
+        url_poster: https://img.mediux.io/assets/original/c6097023-231a-4bd5-987a-7f5f250fbe32.png

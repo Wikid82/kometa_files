@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/1611146-the-housemaid-collection
-    url_poster: https://api.mediux.pro/assets/7678c0e9-8ed4-4682-8ba2-f14335fb35f9 # Poster by Pejamas on MediUX. https://mediux.pro/sets/42243
+    url_poster: https://img.mediux.io/assets/original/7678c0e9-8ed4-4682-8ba2-f14335fb35f9.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/42243

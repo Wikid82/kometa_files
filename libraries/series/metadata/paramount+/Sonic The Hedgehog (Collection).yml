@@ -1,7 +1,7 @@
 metadata:
 
-  tt18291136: # IMDB id for Knuckles. Set by RuviLev on MediUX. https://mediux.pro/sets/24730 (TMDb 158300)
-    url_poster: https://api.mediux.pro/assets/cb4c9c64-8518-4ccb-a005-3ad7161d25ae
+  tt18291136: # IMDB id for Knuckles. Set by RuviLev on MediUX. https://mediux.io/sets/24730 (TMDb 158300)
+    url_poster: https://img.mediux.io/assets/original/cb4c9c64-8518-4ccb-a005-3ad7161d25ae.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/29797339-b25e-4238-9c5f-3b79b319e54e
+        url_poster: https://img.mediux.io/assets/original/29797339-b25e-4238-9c5f-3b79b319e54e.jpg

@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/573436-spider-man-spider-verse-collection
-    url_poster: https://api.mediux.pro/assets/39a07b87-f404-4dde-8698-ab7ae2035c90 # Poster by Pejamas on MediUX. https://mediux.pro/sets/4786
+    url_poster: https://img.mediux.io/assets/original/39a07b87-f404-4dde-8698-ab7ae2035c90.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/4786

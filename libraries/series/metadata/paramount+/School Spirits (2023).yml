@@ -1,11 +1,11 @@
 metadata:
 
-  tt21057450: # IMDB id for School Spirits. Set by fwlolx on MediUX. https://mediux.pro/sets/30097 (TMDb 208397)
-    url_poster: https://api.mediux.pro/assets/677e266b-191d-4dc5-a035-ad68b29bba90
+  tt21057450: # IMDB id for School Spirits. Set by fwlolx on MediUX. https://mediux.io/sets/30097 (TMDb 208397)
+    url_poster: https://img.mediux.io/assets/original/677e266b-191d-4dc5-a035-ad68b29bba90.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/c0b41997-8cc2-47e6-a569-499b95bae55c
+        url_poster: https://img.mediux.io/assets/original/c0b41997-8cc2-47e6-a569-499b95bae55c.png
       2:
-        url_poster: https://api.mediux.pro/assets/4733e439-f569-4d3f-ae64-11b716b22272
+        url_poster: https://img.mediux.io/assets/original/4733e439-f569-4d3f-ae64-11b716b22272.png
       3:
-        url_poster: https://api.mediux.pro/assets/3504dd8c-30cc-4c89-a001-29fea8d4290a
+        url_poster: https://img.mediux.io/assets/original/3504dd8c-30cc-4c89-a001-29fea8d4290a.png

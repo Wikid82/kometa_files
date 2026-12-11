@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/263-the-dark-knight-collection
-    url_poster: https://api.mediux.pro/assets/2edab58d-9f7d-42bb-b405-1e9ffe1c991a #  Poster by Pejamas on MediUX. https://mediux.pro/sets/8793
+    url_poster: https://img.mediux.io/assets/original/2edab58d-9f7d-42bb-b405-1e9ffe1c991a.jpg #  Poster by Pejamas on MediUX. https://mediux.io/sets/8793

@@ -1,7 +1,7 @@
 metadata:
 
-  tt19395018: # IMDB id for Constellation. Set by Pejamas on MediUX. https://mediux.pro/sets/5368 (TMDb 197125)
-    url_poster: https://api.mediux.pro/assets/b56b64c6-dc88-470e-8de9-3cb73aca29d9
+  tt19395018: # IMDB id for Constellation. Set by Pejamas on MediUX. https://mediux.io/sets/5368 (TMDb 197125)
+    url_poster: https://img.mediux.io/assets/original/b56b64c6-dc88-470e-8de9-3cb73aca29d9.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/68cc828b-9ed8-4edc-8847-6305078a6002
+        url_poster: https://img.mediux.io/assets/original/68cc828b-9ed8-4edc-8847-6305078a6002.jpg

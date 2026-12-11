@@ -1,9 +1,9 @@
 metadata:
 
-  tt3766376: # IMDB id for Vice Principals. Set by Pejamas on MediUX. https://mediux.pro/sets/31869 (TMDb 65150)
-    url_poster: https://api.mediux.pro/assets/419c56bc-c5fe-4e6d-8178-44d63af37654
+  tt3766376: # IMDB id for Vice Principals. Set by Pejamas on MediUX. https://mediux.io/sets/31869 (TMDb 65150)
+    url_poster: https://img.mediux.io/assets/original/419c56bc-c5fe-4e6d-8178-44d63af37654.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/490f9687-9a35-4166-9f3a-96e473ef3788
+        url_poster: https://img.mediux.io/assets/original/490f9687-9a35-4166-9f3a-96e473ef3788.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/3d177123-c1e7-4796-bdaf-5a3ea8dfce85
+        url_poster: https://img.mediux.io/assets/original/3d177123-c1e7-4796-bdaf-5a3ea8dfce85.jpg

@@ -1,9 +1,9 @@
 metadata:
 
-  tt12637874: # IMDB id for Fallout. Set by Pejamas on MediUX. https://mediux.pro/sets/15455 (TMDb 106379)
-    url_poster: https://api.mediux.pro/assets/df15e0eb-0453-4e98-873c-0567f5bb4c43
+  tt12637874: # IMDB id for Fallout. Set by Pejamas on MediUX. https://mediux.io/sets/15455 (TMDb 106379)
+    url_poster: https://img.mediux.io/assets/original/df15e0eb-0453-4e98-873c-0567f5bb4c43.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/149c6e41-fc4b-476a-bc6d-d2a8caec6b85
+        url_poster: https://img.mediux.io/assets/original/149c6e41-fc4b-476a-bc6d-d2a8caec6b85.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/bc9db1d8-8b74-448f-b913-15a53d1b9a23
+        url_poster: https://img.mediux.io/assets/original/bc9db1d8-8b74-448f-b913-15a53d1b9a23.jpg

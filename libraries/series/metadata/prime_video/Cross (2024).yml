@@ -1,9 +1,9 @@
 metadata:
 
-  tt11794812: # IMDB id for Cross. Set by Pejamas on MediUX. https://mediux.pro/sets/27895 (TMDb 213306)
-    url_poster: https://api.mediux.pro/assets/ceadb3df-1f74-49bc-9d98-fbd9435e7f67
+  tt11794812: # IMDB id for Cross. Set by Pejamas on MediUX. https://mediux.io/sets/27895 (TMDb 213306)
+    url_poster: https://img.mediux.io/assets/original/ceadb3df-1f74-49bc-9d98-fbd9435e7f67.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/90a47395-2688-458f-ab94-7b80d3581adf
+        url_poster: https://img.mediux.io/assets/original/90a47395-2688-458f-ab94-7b80d3581adf.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/8fcfda86-00c6-4639-98ae-a13a9de7ab8b
+        url_poster: https://img.mediux.io/assets/original/8fcfda86-00c6-4639-98ae-a13a9de7ab8b.jpg

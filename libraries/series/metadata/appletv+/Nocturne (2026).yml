@@ -1,6 +1,6 @@
 metadata:
-  tt26598805: # IMDB id for Nocturne. Set by fwlolx on MediUX. https://mediux.pro/sets/63035 (TMDb 292741)
-    url_poster: https://api.mediux.pro/assets/fb61ccd0-0d40-499d-81c5-f5757299ace5
+  tt26598805: # IMDB id for Nocturne. Set by fwlolx on MediUX. https://mediux.io/sets/63035 (TMDb 292741)
+    url_poster: https://img.mediux.io/assets/original/fb61ccd0-0d40-499d-81c5-f5757299ace5.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/d4c907fd-a421-44c4-aa67-efe09e679db0
+        url_poster: https://img.mediux.io/assets/original/d4c907fd-a421-44c4-aa67-efe09e679db0.png

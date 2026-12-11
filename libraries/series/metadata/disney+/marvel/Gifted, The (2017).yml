@@ -1,9 +1,9 @@
 metadata:
 
-  tt4396630: # IMDB id for The Gifted. Set by Pejamas on MediUX. https://mediux.pro/sets/3030 (TMDb 69629)
-    url_poster: https://api.mediux.pro/assets/e2de76e9-23ef-4fb1-8cd9-20ae4951d90e
+  tt4396630: # IMDB id for The Gifted. Set by Pejamas on MediUX. https://mediux.io/sets/3030 (TMDb 69629)
+    url_poster: https://img.mediux.io/assets/original/e2de76e9-23ef-4fb1-8cd9-20ae4951d90e.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/0706cc8e-f566-4fd8-be20-e9d3a63abf8b
+        url_poster: https://img.mediux.io/assets/original/0706cc8e-f566-4fd8-be20-e9d3a63abf8b.png
       2:
-        url_poster: https://api.mediux.pro/assets/9392d356-0572-4ecf-b738-72253c8022f8
+        url_poster: https://img.mediux.io/assets/original/9392d356-0572-4ecf-b738-72253c8022f8.png

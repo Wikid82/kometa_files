@@ -3,5 +3,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/86311-the-avengers-collection
-    url_background: https://api.mediux.pro/assets/615b4d20-057f-4fef-8137-a66bf62297d9
-    url_poster: https://api.mediux.pro/assets/5c491978-021c-43c3-8019-56aac3421bc6 # Poster by Pejamas on MediUX. https://mediux.pro/sets/3130
+    url_background: https://img.mediux.io/assets/original/615b4d20-057f-4fef-8137-a66bf62297d9.jpg
+    url_poster: https://img.mediux.io/assets/original/5c491978-021c-43c3-8019-56aac3421bc6.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3130

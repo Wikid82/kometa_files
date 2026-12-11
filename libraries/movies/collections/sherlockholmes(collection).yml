@@ -3,5 +3,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/102322-sherlock-holmes-collection
-    url_background: https://api.mediux.pro/assets/a00590f1-c152-4033-9185-b5c9ef762f9e
-    url_poster: https://api.mediux.pro/assets/40109ac2-cc2d-4f47-85b5-5cc779f493d8
+    url_background: https://img.mediux.io/assets/original/a00590f1-c152-4033-9185-b5c9ef762f9e.jpg
+    url_poster: https://img.mediux.io/assets/original/40109ac2-cc2d-4f47-85b5-5cc779f493d8.jpg

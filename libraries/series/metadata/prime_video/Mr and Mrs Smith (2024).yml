@@ -1,7 +1,7 @@
 metadata:
 
-  tt14044212: # IMDB id for Mr. & Mrs. Smith. Set by fwlolx on MediUX. https://mediux.pro/sets/8725 (TMDb 118642)
-    url_poster: https://api.mediux.pro/assets/2a6d33c7-73d2-4ec1-9e9f-2261df5efda6
+  tt14044212: # IMDB id for Mr. & Mrs. Smith. Set by fwlolx on MediUX. https://mediux.io/sets/8725 (TMDb 118642)
+    url_poster: https://img.mediux.io/assets/original/2a6d33c7-73d2-4ec1-9e9f-2261df5efda6.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/e5430a22-b24d-4d54-83fd-eb456146a693
+        url_poster: https://img.mediux.io/assets/original/e5430a22-b24d-4d54-83fd-eb456146a693.png

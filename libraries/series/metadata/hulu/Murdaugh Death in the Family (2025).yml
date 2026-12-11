@@ -1,6 +1,6 @@
 metadata:
-  tt19853270: # IMDB id for Murdaugh: Death in the Family. Set by Pejamas on MediUX. https://mediux.pro/sets/39060 (TMDb 270734)
-    url_poster: https://api.mediux.pro/assets/9cabbbc8-3e6c-43fc-90c2-1ebcb7966ac7
+  tt19853270: # IMDB id for Murdaugh: Death in the Family. Set by Pejamas on MediUX. https://mediux.io/sets/39060 (TMDb 270734)
+    url_poster: https://img.mediux.io/assets/original/9cabbbc8-3e6c-43fc-90c2-1ebcb7966ac7.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/6ad327e1-3730-4708-b061-9cc27a917adc
+        url_poster: https://img.mediux.io/assets/original/6ad327e1-3730-4708-b061-9cc27a917adc.jpg

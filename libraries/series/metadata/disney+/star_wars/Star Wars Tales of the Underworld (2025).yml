@@ -1,7 +1,7 @@
 metadata:
 
-  tt36414431: # IMDB id for Star Wars: Tales of the Underworld. Set by Pejamas on MediUX. https://mediux.pro/sets/32644 (TMDb 288055)
-    url_poster: https://api.mediux.pro/assets/fb096ba9-c9e9-47fb-a2cc-adeb8502017a
+  tt36414431: # IMDB id for Star Wars: Tales of the Underworld. Set by Pejamas on MediUX. https://mediux.io/sets/32644 (TMDb 288055)
+    url_poster: https://img.mediux.io/assets/original/fb096ba9-c9e9-47fb-a2cc-adeb8502017a.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/ed091136-cb58-4868-86e1-3cee85d6c726
+        url_poster: https://img.mediux.io/assets/original/ed091136-cb58-4868-86e1-3cee85d6c726.jpg

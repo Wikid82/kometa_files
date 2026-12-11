@@ -1,7 +1,7 @@
 metadata:
 
-  tt15203646: # IMDB id for Bad Monkey. Set by Pejamas on MediUX. https://mediux.pro/sets/23350 (TMDb 130853)
-    url_poster: https://api.mediux.pro/assets/69819b16-b7d1-403d-8255-f7ec4903acc9
+  tt15203646: # IMDB id for Bad Monkey. Set by Pejamas on MediUX. https://mediux.io/sets/23350 (TMDb 130853)
+    url_poster: https://img.mediux.io/assets/original/69819b16-b7d1-403d-8255-f7ec4903acc9.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/0b6c3f45-e1d6-490c-9b7e-dd0531236f5a
+        url_poster: https://img.mediux.io/assets/original/0b6c3f45-e1d6-490c-9b7e-dd0531236f5a.jpg

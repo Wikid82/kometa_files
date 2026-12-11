@@ -1,7 +1,7 @@
 metadata:
 
-  211358: # TMDB id for Under the Bridge. Set by Pejamas on MediUX. https://mediux.pro/sets/17553
-    url_poster: https://api.mediux.pro/assets/0808b47c-ea46-4b09-b183-c7238160d4d5
+  211358: # TMDB id for Under the Bridge. Set by Pejamas on MediUX. https://mediux.io/sets/17553
+    url_poster: https://img.mediux.io/assets/original/0808b47c-ea46-4b09-b183-c7238160d4d5.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/87e0ec0e-0fb2-4928-bbe4-d2547ae6a03d
+        url_poster: https://img.mediux.io/assets/original/87e0ec0e-0fb2-4928-bbe4-d2547ae6a03d.jpg

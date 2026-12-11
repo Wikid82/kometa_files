@@ -1,7 +1,7 @@
 metadata:
 
-  tt13966962: # IMDB id for Echo. Set by Pejamas on MediUX. https://mediux.pro/sets/3107 (TMDb 122226)
-    url_poster: https://api.mediux.pro/assets/930ed32b-aa4f-42d5-a115-dc49cd451792
+  tt13966962: # IMDB id for Echo. Set by Pejamas on MediUX. https://mediux.io/sets/3107 (TMDb 122226)
+    url_poster: https://img.mediux.io/assets/original/930ed32b-aa4f-42d5-a115-dc49cd451792.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/bdb71a5a-1e49-4884-92e2-de7602eed5fa
+        url_poster: https://img.mediux.io/assets/original/bdb71a5a-1e49-4884-92e2-de7602eed5fa.jpg

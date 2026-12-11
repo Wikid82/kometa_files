@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543819-wolverine
-    url_poster: https://api.mediux.pro/assets/ffd1bdce-7174-4175-9006-93484081312b # Poster by Pejamas on MediUX. https://mediux.pro/sets/4783
+    url_poster: https://img.mediux.io/assets/original/ffd1bdce-7174-4175-9006-93484081312b.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/4783

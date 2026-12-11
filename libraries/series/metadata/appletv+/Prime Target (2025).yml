@@ -1,7 +1,7 @@
 metadata:
 
-  tt31186958: # IMDB id for Prime Target. Set by Pejamas on MediUX. https://mediux.pro/sets/30179 (TMDb 246381)
-    url_poster: https://api.mediux.pro/assets/05bde15e-d09f-4e12-9bb8-21c89fe9c2d9
+  tt31186958: # IMDB id for Prime Target. Set by Pejamas on MediUX. https://mediux.io/sets/30179 (TMDb 246381)
+    url_poster: https://img.mediux.io/assets/original/05bde15e-d09f-4e12-9bb8-21c89fe9c2d9.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/12a6d045-5098-48db-a6b9-6b9df5172015
+        url_poster: https://img.mediux.io/assets/original/12a6d045-5098-48db-a6b9-6b9df5172015.jpg

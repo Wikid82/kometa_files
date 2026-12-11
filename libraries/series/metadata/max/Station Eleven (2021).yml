@@ -1,7 +1,7 @@
 metadata:
 
-  tt10574236: # IMDB id for Station Eleven. Set by Pejamas on MediUX. https://mediux.pro/sets/13554 (TMDb 90972)
-    url_poster: https://api.mediux.pro/assets/dd6f4c39-fcd8-408c-86b5-e7cbb61ec408
+  tt10574236: # IMDB id for Station Eleven. Set by Pejamas on MediUX. https://mediux.io/sets/13554 (TMDb 90972)
+    url_poster: https://img.mediux.io/assets/original/dd6f4c39-fcd8-408c-86b5-e7cbb61ec408.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/765cc993-d5ee-4a79-947f-1d7243e5110d
+        url_poster: https://img.mediux.io/assets/original/765cc993-d5ee-4a79-947f-1d7243e5110d.jpg

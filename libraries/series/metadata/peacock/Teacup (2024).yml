@@ -1,6 +1,6 @@
 metadata:
-  tt27031263: # IMDB id for Teacup. Set by fwlolx on MediUX. https://mediux.pro/sets/26563 (TMDb 247721)
-    url_poster: https://api.mediux.pro/assets/aa59cca2-ca07-43f2-97ff-234c16ac0f20
+  tt27031263: # IMDB id for Teacup. Set by fwlolx on MediUX. https://mediux.io/sets/26563 (TMDb 247721)
+    url_poster: https://img.mediux.io/assets/original/aa59cca2-ca07-43f2-97ff-234c16ac0f20.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/55d48518-367f-4a34-8de7-d441be1ccdef
+        url_poster: https://img.mediux.io/assets/original/55d48518-367f-4a34-8de7-d441be1ccdef.png

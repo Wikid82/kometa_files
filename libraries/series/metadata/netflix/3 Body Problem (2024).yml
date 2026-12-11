@@ -1,7 +1,7 @@
 metadata:
 
-  tt13016388: # IMDB id for 3 Body Problem. Set by Pejamas on MediUX. https://mediux.pro/sets/2370 (TMDb 108545)
-    url_poster: https://api.mediux.pro/assets/a6d42e50-b203-45d4-bd69-23b696633c0f
+  tt13016388: # IMDB id for 3 Body Problem. Set by Pejamas on MediUX. https://mediux.io/sets/2370 (TMDb 108545)
+    url_poster: https://img.mediux.io/assets/original/a6d42e50-b203-45d4-bd69-23b696633c0f.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/51c697b1-f480-462a-a072-69eee73fa93b
+        url_poster: https://img.mediux.io/assets/original/51c697b1-f480-462a-a072-69eee73fa93b.jpg

@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/87096-avatar-collection
-    url_poster: https://api.mediux.pro/assets/eb103970-c8e7-44e8-9da1-72763c89af87 # Poster by Pejamas on MediUX. https://mediux.pro/sets/9705
+    url_poster: https://img.mediux.io/assets/original/eb103970-c8e7-44e8-9da1-72763c89af87.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/9705

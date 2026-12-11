@@ -1,9 +1,9 @@
 metadata:
 
-  tt17220216: # IMDB id for Monarch: Legacy of Monsters. Set by Pejamas on MediUX. https://mediux.pro/sets/2479 (TMDb 202411)
-    url_poster: https://api.mediux.pro/assets/d4249ccd-2c70-4937-9d57-d707bacbf415
+  tt17220216: # IMDB id for Monarch: Legacy of Monsters. Set by Pejamas on MediUX. https://mediux.io/sets/2479 (TMDb 202411)
+    url_poster: https://img.mediux.io/assets/original/d4249ccd-2c70-4937-9d57-d707bacbf415.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/ba317426-e7b7-4042-ba91-af0b7ff91d2d
+        url_poster: https://img.mediux.io/assets/original/ba317426-e7b7-4042-ba91-af0b7ff91d2d.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/fe9d1390-910f-4c65-a76b-41f7d276e6f9
+        url_poster: https://img.mediux.io/assets/original/fe9d1390-910f-4c65-a76b-41f7d276e6f9.jpg

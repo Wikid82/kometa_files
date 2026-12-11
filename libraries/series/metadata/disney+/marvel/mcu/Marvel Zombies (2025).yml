@@ -1,7 +1,7 @@
 metadata:
 
-  tt16027014: # IMDB id for Marvel Zombies. Set by Pejamas on MediUX. https://mediux.pro/sets/37350 (TMDb 138505)
-    url_poster: https://api.mediux.pro/assets/d8403cb4-6243-4b11-b6dd-95b1e5ca6298
+  tt16027014: # IMDB id for Marvel Zombies. Set by Pejamas on MediUX. https://mediux.io/sets/37350 (TMDb 138505)
+    url_poster: https://img.mediux.io/assets/original/d8403cb4-6243-4b11-b6dd-95b1e5ca6298.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/7f4c3870-cc1d-4f87-8414-dbed3aa2c057
+        url_poster: https://img.mediux.io/assets/original/7f4c3870-cc1d-4f87-8414-dbed3aa2c057.jpg

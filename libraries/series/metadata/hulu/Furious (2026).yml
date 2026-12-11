@@ -1,6 +1,6 @@
 metadata:
-  tt36303968: # IMDB id for Furious. Set by Pejamas on MediUX. https://mediux.pro/sets/57004 (TMDb 287238)
-    url_poster: https://api.mediux.pro/assets/9238149a-6929-415e-a821-7d300cb9868f
+  tt36303968: # IMDB id for Furious. Set by Pejamas on MediUX. https://mediux.io/sets/57004 (TMDb 287238)
+    url_poster: https://img.mediux.io/assets/original/9238149a-6929-415e-a821-7d300cb9868f.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/973a848a-d8b3-418a-81fd-31b0fa8cb49a
+        url_poster: https://img.mediux.io/assets/original/973a848a-d8b3-418a-81fd-31b0fa8cb49a.jpg

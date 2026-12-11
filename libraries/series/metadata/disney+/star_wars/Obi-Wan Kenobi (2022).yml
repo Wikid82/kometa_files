@@ -1,7 +1,7 @@
 metadata:
 
-  tt8466564: # IMDB id for Obi-Wan Kenobi. Set by Pejamas on MediUX. https://mediux.pro/sets/8083 (TMDb 92830)
-    url_poster: https://api.mediux.pro/assets/624558a0-8969-4649-ba83-8ae1535f48f2
+  tt8466564: # IMDB id for Obi-Wan Kenobi. Set by Pejamas on MediUX. https://mediux.io/sets/8083 (TMDb 92830)
+    url_poster: https://img.mediux.io/assets/original/624558a0-8969-4649-ba83-8ae1535f48f2.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/d8886889-2c33-4e1d-80bc-265e96efa9bb
+        url_poster: https://img.mediux.io/assets/original/d8886889-2c33-4e1d-80bc-265e96efa9bb.jpg

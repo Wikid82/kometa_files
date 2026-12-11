@@ -1,12 +1,12 @@
 metadata:
 
-  tt12324366: # IMDB id for Percy Jackson and the Olympians. Set by tallinex on MediUX. https://mediux.pro/sets/35874 (TMDb 103540)
-    url_poster: https://api.mediux.pro/assets/09b363a9-3c5a-4b66-8962-2960477f6b8e
-    url_background: https://api.mediux.pro/assets/908e2f1e-604e-41e4-b3f9-c21691123094
+  tt12324366: # IMDB id for Percy Jackson and the Olympians. Set by tallinex on MediUX. https://mediux.io/sets/35874 (TMDb 103540)
+    url_poster: https://img.mediux.io/assets/original/09b363a9-3c5a-4b66-8962-2960477f6b8e.jpg
+    url_background: https://img.mediux.io/assets/original/908e2f1e-604e-41e4-b3f9-c21691123094.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/52724faa-19df-4c6c-9245-89122bebe403
+        url_poster: https://img.mediux.io/assets/original/52724faa-19df-4c6c-9245-89122bebe403.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/27a0d2d3-e1c6-46f9-85f3-75669d5163b0
+        url_poster: https://img.mediux.io/assets/original/27a0d2d3-e1c6-46f9-85f3-75669d5163b0.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/14ac518a-00c4-47e7-b69d-990326f5b600
+        url_poster: https://img.mediux.io/assets/original/14ac518a-00c4-47e7-b69d-990326f5b600.jpg

@@ -1,7 +1,7 @@
 metadata:
 
-  tt13172612: # IMDB id for Happy Face. Set by Pejamas on MediUX. https://mediux.pro/sets/31252 (TMDb 243217)
-    url_poster: https://api.mediux.pro/assets/d7ca2a23-87b8-4b26-b7cd-45bad7a37237
+  tt13172612: # IMDB id for Happy Face. Set by Pejamas on MediUX. https://mediux.io/sets/31252 (TMDb 243217)
+    url_poster: https://img.mediux.io/assets/original/d7ca2a23-87b8-4b26-b7cd-45bad7a37237.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/0edd35d2-85f9-4b30-9983-288dfe625679
+        url_poster: https://img.mediux.io/assets/original/0edd35d2-85f9-4b30-9983-288dfe625679.jpg

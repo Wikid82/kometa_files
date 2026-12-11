@@ -1,7 +1,7 @@
 metadata:
 
-  tt26545992: # IMDB id for Lanterns. Set by Pejamas on MediUX. https://mediux.pro/sets/58756 (TMDb 95350)
-    url_poster: https://api.mediux.pro/assets/54055ff3-0a60-4a0c-936f-313d76316c1d
+  tt26545992: # IMDB id for Lanterns. Set by Pejamas on MediUX. https://mediux.io/sets/58756 (TMDb 95350)
+    url_poster: https://img.mediux.io/assets/original/54055ff3-0a60-4a0c-936f-313d76316c1d.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/ad439356-af67-4dee-96a5-1ff06255f560
+        url_poster: https://img.mediux.io/assets/original/ad439356-af67-4dee-96a5-1ff06255f560.jpg

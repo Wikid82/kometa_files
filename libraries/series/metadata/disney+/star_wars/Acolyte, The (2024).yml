@@ -1,7 +1,7 @@
 metadata:
 
-  tt12262202: # IMDB id for The Acolyte. Set by Pejamas on MediUX. https://mediux.pro/sets/16078 (TMDb 114479)
-    url_poster: https://api.mediux.pro/assets/76f1e8ee-77ed-4e64-b479-5fcdc2903561
+  tt12262202: # IMDB id for The Acolyte. Set by Pejamas on MediUX. https://mediux.io/sets/16078 (TMDb 114479)
+    url_poster: https://img.mediux.io/assets/original/76f1e8ee-77ed-4e64-b479-5fcdc2903561.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/06364456-12fb-44d5-8eff-b5453a0b65c6
+        url_poster: https://img.mediux.io/assets/original/06364456-12fb-44d5-8eff-b5453a0b65c6.jpg

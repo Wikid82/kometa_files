@@ -1,7 +1,7 @@
 metadata:
 
-  tt15571732: # IMDB id for Agatha All Along. Set by Pejamas on MediUX. https://mediux.pro/sets/22504 (TMDb 138501)
-    url_poster: https://api.mediux.pro/assets/c4d90e89-7bbf-4374-94db-3d8b59fe49e3
+  tt15571732: # IMDB id for Agatha All Along. Set by Pejamas on MediUX. https://mediux.io/sets/22504 (TMDb 138501)
+    url_poster: https://img.mediux.io/assets/original/c4d90e89-7bbf-4374-94db-3d8b59fe49e3.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/3ad6058f-7190-4859-b0a3-e9efdca28ad6
+        url_poster: https://img.mediux.io/assets/original/3ad6058f-7190-4859-b0a3-e9efdca28ad6.jpg

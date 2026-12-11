@@ -1,17 +1,17 @@
 metadata:
 
-  tt14218830: # IMDB id for Abbott Elementary. Set by Pejamas on MediUX. https://mediux.pro/sets/4916 (TMDb 125935)
-    url_poster: https://api.mediux.pro/assets/47233334-82fb-4ca0-a807-9e6e815f957e
+  tt14218830: # IMDB id for Abbott Elementary. Set by Pejamas on MediUX. https://mediux.io/sets/4916 (TMDb 125935)
+    url_poster: https://img.mediux.io/assets/original/47233334-82fb-4ca0-a807-9e6e815f957e.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/51a9dae5-868e-43cb-aa6c-3f6143318bfd
+        url_poster: https://img.mediux.io/assets/original/51a9dae5-868e-43cb-aa6c-3f6143318bfd.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/13852517-d2ef-406f-b314-db80db7e1d9a
+        url_poster: https://img.mediux.io/assets/original/13852517-d2ef-406f-b314-db80db7e1d9a.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/91ddde9e-2fbc-4c9e-9843-516889e8dba9
+        url_poster: https://img.mediux.io/assets/original/91ddde9e-2fbc-4c9e-9843-516889e8dba9.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/ddfb0358-c86f-456c-bcc0-3476486984a8
+        url_poster: https://img.mediux.io/assets/original/ddfb0358-c86f-456c-bcc0-3476486984a8.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/46b623c8-de92-4583-bb1d-82b89b87e2d6
+        url_poster: https://img.mediux.io/assets/original/46b623c8-de92-4583-bb1d-82b89b87e2d6.jpg
       6:
-        url_poster: https://api.mediux.pro/assets/751f0537-595e-4b38-8563-3ff200d6ead3
+        url_poster: https://img.mediux.io/assets/original/751f0537-595e-4b38-8563-3ff200d6ead3.jpg

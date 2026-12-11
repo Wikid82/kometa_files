@@ -1,7 +1,7 @@
 metadata:
-  tt33539520: # IMDB id for Neagley. Set by Pejamas on MediUX. https://mediux.pro/sets/60068 (TMDb 273207)
-    url_poster: https://api.mediux.pro/assets/f3383c23-ceb5-4ea2-b3ac-f9be0c696c30
-    url_background: https://api.mediux.pro/assets/dd4ba51b-c650-45c4-9483-65d8423b3815
+  tt33539520: # IMDB id for Neagley. Set by Pejamas on MediUX. https://mediux.io/sets/60068 (TMDb 273207)
+    url_poster: https://img.mediux.io/assets/original/f3383c23-ceb5-4ea2-b3ac-f9be0c696c30.jpg
+    url_background: https://img.mediux.io/assets/original/dd4ba51b-c650-45c4-9483-65d8423b3815.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/933599d2-51c2-48e0-ac01-8802c1c7ab8e
+        url_poster: https://img.mediux.io/assets/original/933599d2-51c2-48e0-ac01-8802c1c7ab8e.jpg

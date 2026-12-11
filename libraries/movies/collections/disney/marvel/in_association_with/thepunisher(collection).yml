@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8544015-the-punisher
-    url_poster: https://api.mediux.pro/assets/299df380-ff9d-4a58-a226-709132174714 # Poster by Pejamas on MediUX. https://mediux.pro/sets/4766
+    url_poster: https://img.mediux.io/assets/original/299df380-ff9d-4a58-a226-709132174714.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/4766

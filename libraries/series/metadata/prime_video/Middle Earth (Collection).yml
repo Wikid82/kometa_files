@@ -1,13 +1,13 @@
 metadata:
 
-  tt7631058: # IMDB id for The Lord of the Rings: The Rings of Power. Set by Pejamas on MediUX. https://mediux.pro/sets/14995 (TMDb 84773)
-    url_poster: https://api.mediux.pro/assets/c372e5c1-cee2-4236-a537-b520a88ad53d
+  tt7631058: # IMDB id for The Lord of the Rings: The Rings of Power. Set by Pejamas on MediUX. https://mediux.io/sets/14995 (TMDb 84773)
+    url_poster: https://img.mediux.io/assets/original/c372e5c1-cee2-4236-a537-b520a88ad53d.jpg
     seasons:
       0:
-        url_poster: https://api.mediux.pro/assets/4a4ddcba-de3f-49d3-bba0-001d2f8a5918
+        url_poster: https://img.mediux.io/assets/original/4a4ddcba-de3f-49d3-bba0-001d2f8a5918.jpg
       1:
-        url_poster: https://api.mediux.pro/assets/52a0f35c-6bdd-4ee4-8ef5-9cd1e69e5828
+        url_poster: https://img.mediux.io/assets/original/52a0f35c-6bdd-4ee4-8ef5-9cd1e69e5828.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/7fddf4c9-ba6a-4612-8f9a-81a3589ba5ff
+        url_poster: https://img.mediux.io/assets/original/7fddf4c9-ba6a-4612-8f9a-81a3589ba5ff.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/879eaf67-bbef-46ff-a680-dc2f6e1f7325
+        url_poster: https://img.mediux.io/assets/original/879eaf67-bbef-46ff-a680-dc2f6e1f7325.jpg

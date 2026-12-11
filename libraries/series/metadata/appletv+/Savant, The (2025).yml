@@ -1,7 +1,7 @@
 metadata:
 
-  tt27304258: # IMDB id for The Savant. Set by Pejamas on MediUX. https://mediux.pro/sets/37353 (TMDb 223294)
-    url_poster: https://api.mediux.pro/assets/ecab9f89-914e-4591-bcb1-049204ecb18f
+  tt27304258: # IMDB id for The Savant. Set by Pejamas on MediUX. https://mediux.io/sets/37353 (TMDb 223294)
+    url_poster: https://img.mediux.io/assets/original/ecab9f89-914e-4591-bcb1-049204ecb18f.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/80e2230d-8dba-47b2-b6eb-20cb177516ee
+        url_poster: https://img.mediux.io/assets/original/80e2230d-8dba-47b2-b6eb-20cb177516ee.jpg

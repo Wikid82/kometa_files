@@ -1,9 +1,9 @@
 metadata:
 
-  tt27995113: # IMDB id for Black Doves. Set by JourneyOver on MediUX. https://mediux.pro/sets/61662 (TMDb 225385)
-    url_poster: https://api.mediux.pro/assets/764cd180-4f31-4a51-bf1f-81edd2a29528
+  tt27995113: # IMDB id for Black Doves. Set by JourneyOver on MediUX. https://mediux.io/sets/61662 (TMDb 225385)
+    url_poster: https://img.mediux.io/assets/original/764cd180-4f31-4a51-bf1f-81edd2a29528.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/ee00902d-157f-4087-bec9-fe9ba46f5415
+        url_poster: https://img.mediux.io/assets/original/ee00902d-157f-4087-bec9-fe9ba46f5415.png
       2:
-        url_poster: https://api.mediux.pro/assets/2dcb4543-d625-40c3-a420-77abdc4388e4
+        url_poster: https://img.mediux.io/assets/original/2dcb4543-d625-40c3-a420-77abdc4388e4.png

@@ -1,9 +1,9 @@
 metadata:
 
-  tt9253284: # IMDB id for Andor. Set by Pejamas on MediUX. https://mediux.pro/sets/8080 (TMDb 83867)
-    url_poster: https://api.mediux.pro/assets/dafd72f4-0242-4fef-a827-9b432c0c5754
+  tt9253284: # IMDB id for Andor. Set by Pejamas on MediUX. https://mediux.io/sets/8080 (TMDb 83867)
+    url_poster: https://img.mediux.io/assets/original/dafd72f4-0242-4fef-a827-9b432c0c5754.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/e715a8f3-22ef-419c-9af9-df5a6f74b1b5
+        url_poster: https://img.mediux.io/assets/original/e715a8f3-22ef-419c-9af9-df5a6f74b1b5.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/5fbfe5a4-6712-49d8-a749-42cba2983d85
+        url_poster: https://img.mediux.io/assets/original/5fbfe5a4-6712-49d8-a749-42cba2983d85.jpg

@@ -1,9 +1,9 @@
 metadata:
 
-  tt13623148: # IMDB id for I Am Groot. Set by Pejamas on MediUX. https://mediux.pro/sets/3109
-    url_poster: https://api.mediux.pro/assets/b5ef2d0e-3725-4b43-a502-f81733746b6c
+  tt13623148: # IMDB id for I Am Groot. Set by Pejamas on MediUX. https://mediux.io/sets/3109
+    url_poster: https://img.mediux.io/assets/original/b5ef2d0e-3725-4b43-a502-f81733746b6c.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/10d1dbf6-7e80-4d34-acf0-8d8c691d664b
+        url_poster: https://img.mediux.io/assets/original/10d1dbf6-7e80-4d34-acf0-8d8c691d664b.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/2968f903-422c-4a67-b268-1eac1a973074
+        url_poster: https://img.mediux.io/assets/original/2968f903-422c-4a67-b268-1eac1a973074.jpg

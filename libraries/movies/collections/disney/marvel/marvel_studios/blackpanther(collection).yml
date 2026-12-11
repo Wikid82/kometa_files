@@ -3,5 +3,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/529892-black-panther-collection
-    url_background: https://api.mediux.pro/assets/ec9208c6-c0a6-45a0-80a0-53efd540fba5
-    url_poster: https://api.mediux.pro/assets/8393bca4-3053-4f13-a546-b3e477b2a3e6 # Poster by Pejamas on MediUX. https://mediux.pro/sets/3131
+    url_background: https://img.mediux.io/assets/original/ec9208c6-c0a6-45a0-80a0-53efd540fba5.jpg
+    url_poster: https://img.mediux.io/assets/original/8393bca4-3053-4f13-a546-b3e477b2a3e6.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3131

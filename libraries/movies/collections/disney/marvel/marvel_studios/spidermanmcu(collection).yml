@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/531241-spider-man-mcu-collection
-    url_poster: https://api.mediux.pro/assets/7ff6e582-2adf-4d13-8f93-15d362f73247 # Poster by Pejamas on MediUX. https://mediux.pro/sets/3139
+    url_poster: https://img.mediux.io/assets/original/7ff6e582-2adf-4d13-8f93-15d362f73247.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3139

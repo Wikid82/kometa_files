@@ -3,5 +3,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543513-the-world-of-john-wick
-    url_poster: https://api.mediux.pro/assets/11363094-d4f6-46f0-ac5b-b0fc484f1e4b
-    # Poster by Pejamas on MediUX. https://mediux.pro/sets/9246
+    url_poster: https://img.mediux.io/assets/original/11363094-d4f6-46f0-ac5b-b0fc484f1e4b.jpg
+    # Poster by Pejamas on MediUX. https://mediux.io/sets/9246

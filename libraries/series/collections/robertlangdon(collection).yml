@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8544027-robert-langdon
-    url_poster: https://api.mediux.pro/assets/1509b5ff-7f98-4dad-a2a0-3d61a975d0ff # Poster by MiniZaki on MediUX. https://mediux.pro/sets/25201
+    url_poster: https://img.mediux.io/assets/original/1509b5ff-7f98-4dad-a2a0-3d61a975d0ff.png # Poster by MiniZaki on MediUX. https://mediux.io/sets/25201

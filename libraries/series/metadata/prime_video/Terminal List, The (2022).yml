@@ -1,17 +1,17 @@
 metadata:
 
-  tt11743610: # IMDB id for The Terminal List. Set by JourneyOver on MediUX. https://mediux.pro/sets/61221 (TMDb 120911)
-    url_poster: https://api.mediux.pro/assets/c4620aad-527c-4d5e-913f-073023b27e4c
+  tt11743610: # IMDB id for The Terminal List. Set by JourneyOver on MediUX. https://mediux.io/sets/61221 (TMDb 120911)
+    url_poster: https://img.mediux.io/assets/original/c4620aad-527c-4d5e-913f-073023b27e4c.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/8fb58cfd-872a-4738-bcb3-8a9454457cdc
+        url_poster: https://img.mediux.io/assets/original/8fb58cfd-872a-4738-bcb3-8a9454457cdc.png
       2:
-        url_poster: https://api.mediux.pro/assets/c4b210e1-ae37-48a8-8237-95556b94eea8
+        url_poster: https://img.mediux.io/assets/original/c4b210e1-ae37-48a8-8237-95556b94eea8.png
 
 
 
-  tt26576161: # IMDB id for The Terminal List: Dark Wolf. Set by Pejamas on MediUX. https://mediux.pro/sets/36476 (TMDb 219760)
-    url_poster: https://api.mediux.pro/assets/d4b25dd0-a02c-4ac8-9b61-3716e2cecf6f
+  tt26576161: # IMDB id for The Terminal List: Dark Wolf. Set by Pejamas on MediUX. https://mediux.io/sets/36476 (TMDb 219760)
+    url_poster: https://img.mediux.io/assets/original/d4b25dd0-a02c-4ac8-9b61-3716e2cecf6f.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/78ea89f9-1198-4775-9b4a-aa03dd4f5b67
+        url_poster: https://img.mediux.io/assets/original/78ea89f9-1198-4775-9b4a-aa03dd4f5b67.jpg

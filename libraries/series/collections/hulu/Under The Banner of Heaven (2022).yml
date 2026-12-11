@@ -1,7 +1,7 @@
 metadata:
 
-  128095: # TMDB id for Under the Banner of Heaven. Set by sexten on MediUX. https://mediux.pro/sets/57815
-    url_poster: https://api.mediux.pro/assets/7de1c33a-d053-4c6d-a53b-1b0d225e4978
+  128095: # TMDB id for Under the Banner of Heaven. Set by sexten on MediUX. https://mediux.io/sets/57815
+    url_poster: https://img.mediux.io/assets/original/7de1c33a-d053-4c6d-a53b-1b0d225e4978.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/e979378d-7156-4052-93b6-58127a4fb597
+        url_poster: https://img.mediux.io/assets/original/e979378d-7156-4052-93b6-58127a4fb597.jpg

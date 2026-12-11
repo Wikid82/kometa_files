@@ -1,6 +1,6 @@
 metadata:
-  tt30923123: # IMDB id for The Audacity. Set by Pejamas on MediUX. https://mediux.pro/sets/46744 (TMDb 258036)
-    url_poster: https://api.mediux.pro/assets/875177d7-179e-4220-863a-d2f021888bba
+  tt30923123: # IMDB id for The Audacity. Set by Pejamas on MediUX. https://mediux.io/sets/46744 (TMDb 258036)
+    url_poster: https://img.mediux.io/assets/original/875177d7-179e-4220-863a-d2f021888bba.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/4f7ca659-6a8f-40b8-93cc-d1354c9c8a01
+        url_poster: https://img.mediux.io/assets/original/4f7ca659-6a8f-40b8-93cc-d1354c9c8a01.jpg

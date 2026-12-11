@@ -1,9 +1,9 @@
 metadata:
 
-  tt3475734: # IMDB id for Marvel's Agent Carter. Set by Pejamas on MediUX. https://mediux.pro/sets/3031 (TMDb 61550)
-    url_poster: https://api.mediux.pro/assets/54dbed38-4543-45d7-8fe2-ade5800bf107
+  tt3475734: # IMDB id for Marvel's Agent Carter. Set by Pejamas on MediUX. https://mediux.io/sets/3031 (TMDb 61550)
+    url_poster: https://img.mediux.io/assets/original/54dbed38-4543-45d7-8fe2-ade5800bf107.png
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/1f790cf0-739d-4db9-bcfb-83ba80dd36ae
+        url_poster: https://img.mediux.io/assets/original/1f790cf0-739d-4db9-bcfb-83ba80dd36ae.png
       2:
-        url_poster: https://api.mediux.pro/assets/5d76b57b-d116-44bf-bd0a-3bdc96d556a9
+        url_poster: https://img.mediux.io/assets/original/5d76b57b-d116-44bf-bd0a-3bdc96d556a9.png

@@ -1,15 +1,15 @@
 metadata:
-  tt28197237: # IMDB id for Suspect: The Shooting of Jean Charles de Menezes. Set by Pejamas on MediUX. https://mediux.pro/sets/32522 (TMDb 229236)
-    url_poster: https://api.mediux.pro/assets/408f2cc1-9ec4-4b0b-96ee-d547adb40b49
+  tt28197237: # IMDB id for Suspect: The Shooting of Jean Charles de Menezes. Set by Pejamas on MediUX. https://mediux.io/sets/32522 (TMDb 229236)
+    url_poster: https://img.mediux.io/assets/original/408f2cc1-9ec4-4b0b-96ee-d547adb40b49.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/e0825ffb-09b4-48ed-8acc-1bfc50e9f23c
+        url_poster: https://img.mediux.io/assets/original/e0825ffb-09b4-48ed-8acc-1bfc50e9f23c.jpg
         episodes:
           1:
-            url_poster: https://api.mediux.pro/assets/b0ce70c3-0d81-45aa-8a26-1a90f237ef40
+            url_poster: https://img.mediux.io/assets/original/b0ce70c3-0d81-45aa-8a26-1a90f237ef40.png
           2:
-            url_poster: https://api.mediux.pro/assets/24a58a3f-f384-4786-be67-71735e8fe920
+            url_poster: https://img.mediux.io/assets/original/24a58a3f-f384-4786-be67-71735e8fe920.png
           3:
-            url_poster: https://api.mediux.pro/assets/5c294b84-32f3-4846-a12d-0189e0bc7c86
+            url_poster: https://img.mediux.io/assets/original/5c294b84-32f3-4846-a12d-0189e0bc7c86.png
           4:
-            url_poster: https://api.mediux.pro/assets/c50c6dbb-1722-4003-8445-98f27b6d8a75
+            url_poster: https://img.mediux.io/assets/original/c50c6dbb-1722-4003-8445-98f27b6d8a75.png

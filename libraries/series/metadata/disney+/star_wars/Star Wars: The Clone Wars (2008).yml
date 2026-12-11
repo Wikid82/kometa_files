@@ -1,19 +1,19 @@
 metadata:
 
-  tt0458290: # IMDB id for Star Wars: The Clone Wars. Set by Pejamas on MediUX. https://mediux.pro/sets/8078 (TMDb 4194)
-    url_poster: https://api.mediux.pro/assets/a03b085c-8d4f-4eb2-88de-029defbf6d97
+  tt0458290: # IMDB id for Star Wars: The Clone Wars. Set by Pejamas on MediUX. https://mediux.io/sets/8078 (TMDb 4194)
+    url_poster: https://img.mediux.io/assets/original/a03b085c-8d4f-4eb2-88de-029defbf6d97.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/89f13d9e-65ba-40b7-975f-0ab14d94f106
+        url_poster: https://img.mediux.io/assets/original/89f13d9e-65ba-40b7-975f-0ab14d94f106.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/27826ff1-d122-45f3-bcbf-8a53505d5947
+        url_poster: https://img.mediux.io/assets/original/27826ff1-d122-45f3-bcbf-8a53505d5947.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/8aa2a875-d7f5-4aaf-af8a-10341e7474ca
+        url_poster: https://img.mediux.io/assets/original/8aa2a875-d7f5-4aaf-af8a-10341e7474ca.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/fcdf604f-5133-49c2-86aa-0cb4b329023e
+        url_poster: https://img.mediux.io/assets/original/fcdf604f-5133-49c2-86aa-0cb4b329023e.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/ae96beb7-1ee5-440f-91a7-e8ddfce28ea0
+        url_poster: https://img.mediux.io/assets/original/ae96beb7-1ee5-440f-91a7-e8ddfce28ea0.jpg
       6:
-        url_poster: https://api.mediux.pro/assets/147da59d-c875-40f0-8802-3906bfc2342f
+        url_poster: https://img.mediux.io/assets/original/147da59d-c875-40f0-8802-3906bfc2342f.jpg
       7:
-        url_poster: https://api.mediux.pro/assets/64efed33-55d5-466d-8dfe-31550237bfbb
+        url_poster: https://img.mediux.io/assets/original/64efed33-55d5-466d-8dfe-31550237bfbb.jpg

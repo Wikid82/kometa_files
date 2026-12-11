@@ -1,11 +1,11 @@
 metadata:
 
-  tt14688458: # IMDB id for Silo. Set by Pejamas on MediUX. https://mediux.pro/sets/13553 (TMDb 125988)
-    url_poster: https://api.mediux.pro/assets/292ced0a-7a54-44ad-ac1c-616f839d4b50
+  tt14688458: # IMDB id for Silo. Set by Pejamas on MediUX. https://mediux.io/sets/13553 (TMDb 125988)
+    url_poster: https://img.mediux.io/assets/original/292ced0a-7a54-44ad-ac1c-616f839d4b50.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/bfa3d0e1-02f7-421a-9185-9a4637195954
+        url_poster: https://img.mediux.io/assets/original/bfa3d0e1-02f7-421a-9185-9a4637195954.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/cacb2ccd-32d2-4a76-8533-5a30b933def3
+        url_poster: https://img.mediux.io/assets/original/cacb2ccd-32d2-4a76-8533-5a30b933def3.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/9e614952-3fcb-4b15-b276-95695b78a631
+        url_poster: https://img.mediux.io/assets/original/9e614952-3fcb-4b15-b276-95695b78a631.jpg

@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/131292-iron-man-collection
-    url_poster: https://api.mediux.pro/assets/c318398a-96e3-4d18-8776-7e12c258e204 # Poster by Pejamas on MediUX. https://mediux.pro/sets/3137
+    url_poster: https://img.mediux.io/assets/original/c318398a-96e3-4d18-8776-7e12c258e204.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3137

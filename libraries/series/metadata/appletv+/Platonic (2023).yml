@@ -1,9 +1,9 @@
 metadata:
 
-  tt13366604: # IMDB id for Platonic. Set by Pejamas on MediUX. https://mediux.pro/sets/35969 (TMDb 112211)
-    url_poster: https://api.mediux.pro/assets/a86bb932-ba69-483a-b003-909fc73204ab
+  tt13366604: # IMDB id for Platonic. Set by Pejamas on MediUX. https://mediux.io/sets/35969 (TMDb 112211)
+    url_poster: https://img.mediux.io/assets/original/a86bb932-ba69-483a-b003-909fc73204ab.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/770116d3-d82b-4bce-a247-9162e56db391
+        url_poster: https://img.mediux.io/assets/original/770116d3-d82b-4bce-a247-9162e56db391.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/94d0464b-0b2c-4ad2-be39-cdb9998604e5
+        url_poster: https://img.mediux.io/assets/original/94d0464b-0b2c-4ad2-be39-cdb9998604e5.jpg

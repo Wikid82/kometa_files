@@ -1,44 +1,44 @@
 metadata:
 
 
-  11: # Star Wars (1977) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/5b1cfb54-4b57-4f23-b4e7-f54aa51b424d
+  11: # Star Wars (1977) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/5b1cfb54-4b57-4f23-b4e7-f54aa51b424d.jpg
 
-  1891: # The Empire Strikes Back (1980) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/4aa8cadf-c162-459c-85ae-938453048617
+  1891: # The Empire Strikes Back (1980) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/4aa8cadf-c162-459c-85ae-938453048617.jpg
 
-  1892: # Return of the Jedi (1983) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/784dc969-db54-4547-824e-179439a6a75e
+  1892: # Return of the Jedi (1983) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/784dc969-db54-4547-824e-179439a6a75e.jpg
 
-  1893: # Star Wars: Episode I - The Phantom Menace (1999) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/d83d8fb9-aeed-4c27-b0fb-33c6317d288c
+  1893: # Star Wars: Episode I - The Phantom Menace (1999) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/d83d8fb9-aeed-4c27-b0fb-33c6317d288c.jpg
 
-  1894: # Star Wars: Episode II - Attack of the Clones (2002) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/ad0eb2d1-9eb9-49d9-8c17-c4c15acce3af
+  1894: # Star Wars: Episode II - Attack of the Clones (2002) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/ad0eb2d1-9eb9-49d9-8c17-c4c15acce3af.jpg
 
-  1895: # Star Wars: Episode III - Revenge of the Sith (2005) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/aac26f61-0a20-424d-bd06-2deffafc6991
+  1895: # Star Wars: Episode III - Revenge of the Sith (2005) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/aac26f61-0a20-424d-bd06-2deffafc6991.jpg
 
-  140607: # Star Wars: The Force Awakens (2015) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/f064c961-894f-4c0a-a268-cfb73ab73812
+  140607: # Star Wars: The Force Awakens (2015) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/f064c961-894f-4c0a-a268-cfb73ab73812.jpg
 
-  181808: # Star Wars: The Last Jedi (2017) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/3e2cb806-37aa-48ea-b9b1-d5eb1694d1b8
+  181808: # Star Wars: The Last Jedi (2017) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/3e2cb806-37aa-48ea-b9b1-d5eb1694d1b8.jpg
 
-  181812: # Star Wars: The Rise of Skywalker (2019) Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
-    url_poster: https://api.mediux.pro/assets/5fd0a162-463f-4c93-99d6-af17c5081a99
-
-
-  330459: # Rogue One: A Star Wars Story (2016) Poster by Pejamas on MediUX. https://mediux.pro/sets/8088
-    url_poster: https://api.mediux.pro/assets/257ad48a-8d43-43dd-b440-1030afd0acd4
+  181812: # Star Wars: The Rise of Skywalker (2019) Poster by Pejamas on MediUX. https://mediux.io/sets/8077
+    url_poster: https://img.mediux.io/assets/original/5fd0a162-463f-4c93-99d6-af17c5081a99.jpg
 
 
-  348350: # Solo: A Star Wars Story (2018) Poster by Pejamas on MediUX. https://mediux.pro/sets/8087
-    url_poster: https://api.mediux.pro/assets/80c77057-f2c9-47d4-9b81-534ba2060330
+  330459: # Rogue One: A Star Wars Story (2016) Poster by Pejamas on MediUX. https://mediux.io/sets/8088
+    url_poster: https://img.mediux.io/assets/original/257ad48a-8d43-43dd-b440-1030afd0acd4.jpg
+
+
+  348350: # Solo: A Star Wars Story (2018) Poster by Pejamas on MediUX. https://mediux.io/sets/8087
+    url_poster: https://img.mediux.io/assets/original/80c77057-f2c9-47d4-9b81-534ba2060330.jpg
 
 
   12180: # Star Wars: The Clone Wars (2008)
-    url_poster: https://api.mediux.pro/assets/9d847f9b-906d-4295-8c26-168bb9b4ed66
+    url_poster: https://img.mediux.io/assets/original/9d847f9b-906d-4295-8c26-168bb9b4ed66.jpg
 
-  1228710: # The Mandalorian and Grogu (2026) Poster by Pejamas on MediUX. https://mediux.pro/sets/56387
-    url_poster: https://api.mediux.pro/assets/9b875d88-5b49-4ef6-90d1-121f76fdb64d
+  1228710: # The Mandalorian and Grogu (2026) Poster by Pejamas on MediUX. https://mediux.io/sets/56387
+    url_poster: https://img.mediux.io/assets/original/9b875d88-5b49-4ef6-90d1-121f76fdb64d.jpg

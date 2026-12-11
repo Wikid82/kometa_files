@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543324-deadpool
-    url_poster: https://api.mediux.pro/assets/d7f3d31c-d57e-4965-bf99-42a63485d72d # Poster by Pejamas on MediUX. https://mediux.pro/sets/4773
+    url_poster: https://img.mediux.io/assets/original/d7f3d31c-d57e-4965-bf99-42a63485d72d.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/4773

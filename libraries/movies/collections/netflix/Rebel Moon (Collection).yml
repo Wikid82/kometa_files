@@ -5,4 +5,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/934765-rebel-moon-collection
-    url_poster: https://api.mediux.pro/assets/2562a8e1-775e-4e0f-b6d9-06f158a079e2 # Poster by Pejamas on MediUX. https://mediux.pro/sets/16175
+    url_poster: https://img.mediux.io/assets/original/2562a8e1-775e-4e0f-b6d9-06f158a079e2.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/16175

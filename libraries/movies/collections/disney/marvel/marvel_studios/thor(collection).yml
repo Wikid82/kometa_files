@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/131296-thor-collection
-    url_poster: https://api.mediux.pro/assets/8dcb7513-23b3-4447-a642-93fbc10fd7c0 # Poster by Pejamas on MediUX. https://mediux.pro/sets/3140
+    url_poster: https://img.mediux.io/assets/original/8dcb7513-23b3-4447-a642-93fbc10fd7c0.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3140

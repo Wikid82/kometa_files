@@ -1,9 +1,9 @@
 metadata:
 
-  tt9018736: # IMDB id for Avatar: The Last Airbender. Set by Pejamas on MediUX. https://mediux.pro/sets/6310 (TMDb 82452)
-    url_poster: https://api.mediux.pro/assets/7fb1ebc2-6a5a-4880-ad68-817e4f2f61f5
+  tt9018736: # IMDB id for Avatar: The Last Airbender. Set by Pejamas on MediUX. https://mediux.io/sets/6310 (TMDb 82452)
+    url_poster: https://img.mediux.io/assets/original/7fb1ebc2-6a5a-4880-ad68-817e4f2f61f5.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/01d67229-f4cc-466e-a669-e6860af860db
+        url_poster: https://img.mediux.io/assets/original/01d67229-f4cc-466e-a669-e6860af860db.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/98c4ccbd-fb57-4ec3-919c-27cdff145831
+        url_poster: https://img.mediux.io/assets/original/98c4ccbd-fb57-4ec3-919c-27cdff145831.jpg

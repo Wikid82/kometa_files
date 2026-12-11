@@ -1,13 +1,13 @@
 metadata:
 
-  tt11712058: # IMDB id for Mayor of Kingstown. Set by fwlolx on MediUX. https://mediux.pro/sets/11027 (TMDb 97951)
-    url_poster: https://api.mediux.pro/assets/5bc76780-8d17-4737-beaa-bbfa48a236cf
+  tt11712058: # IMDB id for Mayor of Kingstown. Set by fwlolx on MediUX. https://mediux.io/sets/11027 (TMDb 97951)
+    url_poster: https://img.mediux.io/assets/original/5bc76780-8d17-4737-beaa-bbfa48a236cf.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/9af5ad09-5f39-4d83-8095-30ec25ea85ae
+        url_poster: https://img.mediux.io/assets/original/9af5ad09-5f39-4d83-8095-30ec25ea85ae.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/57825dcf-7cbd-4efd-8469-5273e0cab406
+        url_poster: https://img.mediux.io/assets/original/57825dcf-7cbd-4efd-8469-5273e0cab406.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/76d8a2b6-360c-4454-948e-73c4511dfb1b
+        url_poster: https://img.mediux.io/assets/original/76d8a2b6-360c-4454-948e-73c4511dfb1b.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/12988592-1b41-408b-a27e-5782e543c2c9
+        url_poster: https://img.mediux.io/assets/original/12988592-1b41-408b-a27e-5782e543c2c9.jpg

@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/382685-now-you-see-me-collection
-    url_poster: https://api.mediux.pro/assets/d7734187-40f1-47a5-915c-0c0fd069ff0a # Poster by Pejamas on MediUX. https://mediux.pro/sets/13812
+    url_poster: https://img.mediux.io/assets/original/d7734187-40f1-47a5-915c-0c0fd069ff0a.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/13812

@@ -1,9 +1,9 @@
 metadata:
 
-  tt18923754: # IMDB id for Daredevil: Born Again. Set by Pejamas on MediUX. https://mediux.pro/sets/31084 (TMDb 202555)
-    url_poster: https://api.mediux.pro/assets/8e0aaa18-1ef3-4cb7-85fa-0c385651a7b0
+  tt18923754: # IMDB id for Daredevil: Born Again. Set by Pejamas on MediUX. https://mediux.io/sets/31084 (TMDb 202555)
+    url_poster: https://img.mediux.io/assets/original/8e0aaa18-1ef3-4cb7-85fa-0c385651a7b0.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/bf6e89f9-1ff3-44b5-aff0-db53c79432d2
+        url_poster: https://img.mediux.io/assets/original/bf6e89f9-1ff3-44b5-aff0-db53c79432d2.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/9f8d2d30-726f-45e3-a129-6f373de3434e
+        url_poster: https://img.mediux.io/assets/original/9f8d2d30-726f-45e3-a129-6f373de3434e.jpg

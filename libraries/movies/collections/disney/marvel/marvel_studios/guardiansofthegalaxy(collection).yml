@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543509-guardians-of-the-galaxy 
-    url_poster: https://api.mediux.pro/assets/99c3e719-0bba-48c1-b5d8-7624357509ee # Poster by Pejamas on MediUX. https://mediux.pro/sets/3136
+    url_poster: https://img.mediux.io/assets/original/99c3e719-0bba-48c1-b5d8-7624357509ee.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/3136

@@ -1,11 +1,11 @@
 metadata:
 
-  tt17491088: # IMDB id for The Diplomat. Set by Pejamas on MediUX. https://mediux.pro/sets/2562 (TMDb 203857)
-    url_poster: https://api.mediux.pro/assets/f9ad1000-5206-4e2d-9de6-a37d44675a47
+  tt17491088: # IMDB id for The Diplomat. Set by Pejamas on MediUX. https://mediux.io/sets/2562 (TMDb 203857)
+    url_poster: https://img.mediux.io/assets/original/f9ad1000-5206-4e2d-9de6-a37d44675a47.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/4cfaa5bb-fd2b-4156-b534-1905626b1183
+        url_poster: https://img.mediux.io/assets/original/4cfaa5bb-fd2b-4156-b534-1905626b1183.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/b1c8516c-1985-44b1-aca6-04b907ad74d2
+        url_poster: https://img.mediux.io/assets/original/b1c8516c-1985-44b1-aca6-04b907ad74d2.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/6e5b3e78-b2ea-4a9f-baf0-14b67ae22298
+        url_poster: https://img.mediux.io/assets/original/6e5b3e78-b2ea-4a9f-baf0-14b67ae22298.jpg

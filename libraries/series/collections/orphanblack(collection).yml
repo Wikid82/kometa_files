@@ -4,4 +4,4 @@ collections:
     collection_order: release.asc
     sync_mode: sync
     tmdb_list_details: https://www.themoviedb.org/list/8543508-orphan-black
-    url_poster:  https://api.mediux.pro/assets/ba21b341-9953-4964-a7ed-72bb5139531a #Set by Pejamas on MediUX. https://mediux.pro/sets/13544
+    url_poster:  https://img.mediux.io/assets/original/ba21b341-9953-4964-a7ed-72bb5139531a.jpg #Set by Pejamas on MediUX. https://mediux.io/sets/13544

@@ -1,11 +1,11 @@
 metadata:
 
-  tt13918776: # IMDB id for The Night Agent. Set by Pejamas on MediUX. https://mediux.pro/sets/30180 (TMDb 129552)
-    url_poster: https://api.mediux.pro/assets/7127a785-8eb5-4249-9b8c-ffe690540bc6
+  tt13918776: # IMDB id for The Night Agent. Set by Pejamas on MediUX. https://mediux.io/sets/30180 (TMDb 129552)
+    url_poster: https://img.mediux.io/assets/original/7127a785-8eb5-4249-9b8c-ffe690540bc6.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/dd4fa0db-2538-4895-985a-01a02e6dc2d4
+        url_poster: https://img.mediux.io/assets/original/dd4fa0db-2538-4895-985a-01a02e6dc2d4.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/3b729003-02d3-470f-b347-1ade17323281
+        url_poster: https://img.mediux.io/assets/original/3b729003-02d3-470f-b347-1ade17323281.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/76d93950-dd1c-4e6e-8a3b-c25747dfce70
+        url_poster: https://img.mediux.io/assets/original/76d93950-dd1c-4e6e-8a3b-c25747dfce70.jpg

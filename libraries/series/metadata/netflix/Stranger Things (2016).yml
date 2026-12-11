@@ -1,15 +1,15 @@
 metadata:
 
-  tt4574334: # IMDB id for Stranger Things. Set by Pejamas on MediUX. https://mediux.pro/sets/31689 (TMDb 66732)
-    url_poster: https://api.mediux.pro/assets/1cc275a8-415c-4cad-a713-f320237d5365
+  tt4574334: # IMDB id for Stranger Things. Set by Pejamas on MediUX. https://mediux.io/sets/31689 (TMDb 66732)
+    url_poster: https://img.mediux.io/assets/original/1cc275a8-415c-4cad-a713-f320237d5365.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/7ed44a1f-3de2-4adc-949c-4662a1686a8e
+        url_poster: https://img.mediux.io/assets/original/7ed44a1f-3de2-4adc-949c-4662a1686a8e.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/13d1083c-cf2d-4819-a1c1-e7223c28894e
+        url_poster: https://img.mediux.io/assets/original/13d1083c-cf2d-4819-a1c1-e7223c28894e.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/189a9e10-d455-4b11-9913-12982ed130d9
+        url_poster: https://img.mediux.io/assets/original/189a9e10-d455-4b11-9913-12982ed130d9.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/1d5c6d6e-4004-4bae-ac5f-e0c289f3fb00
+        url_poster: https://img.mediux.io/assets/original/1d5c6d6e-4004-4bae-ac5f-e0c289f3fb00.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/0ef91b64-db61-4091-b82e-0943c91591b4
+        url_poster: https://img.mediux.io/assets/original/0ef91b64-db61-4091-b82e-0943c91591b4.jpg

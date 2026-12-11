@@ -1,6 +1,6 @@
 metadata:
-  tt23112594: # IMDB id for VisionQuest. Set by Pejamas on MediUX. https://mediux.pro/sets/60284 (TMDb 213375)
-    url_poster: https://api.mediux.pro/assets/195f652f-ef4d-43b5-9c56-61d3279ae0a3
+  tt23112594: # IMDB id for VisionQuest. Set by Pejamas on MediUX. https://mediux.io/sets/60284 (TMDb 213375)
+    url_poster: https://img.mediux.io/assets/original/195f652f-ef4d-43b5-9c56-61d3279ae0a3.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/3b8b6557-160a-41e0-a16c-eb436d15720c
+        url_poster: https://img.mediux.io/assets/original/3b8b6557-160a-41e0-a16c-eb436d15720c.jpg

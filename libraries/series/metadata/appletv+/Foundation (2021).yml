@@ -1,11 +1,11 @@
 metadata:
 
-  tt0804484: # IMDB id for Foundation. Set by Pejamas on MediUX. https://mediux.pro/sets/2441 (TMDb 93740)
-    url_poster: https://api.mediux.pro/assets/38dc0f80-8518-45be-9ffc-9645014ee7e2
+  tt0804484: # IMDB id for Foundation. Set by Pejamas on MediUX. https://mediux.io/sets/2441 (TMDb 93740)
+    url_poster: https://img.mediux.io/assets/original/38dc0f80-8518-45be-9ffc-9645014ee7e2.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/dd9b462a-643f-4625-a7bd-0a1e7955f30d
+        url_poster: https://img.mediux.io/assets/original/dd9b462a-643f-4625-a7bd-0a1e7955f30d.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/f1121ea5-4103-4928-bece-b30be14e200e
+        url_poster: https://img.mediux.io/assets/original/f1121ea5-4103-4928-bece-b30be14e200e.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/e6a3a16f-c561-442e-82ea-cf266ba2cffe
+        url_poster: https://img.mediux.io/assets/original/e6a3a16f-c561-442e-82ea-cf266ba2cffe.jpg

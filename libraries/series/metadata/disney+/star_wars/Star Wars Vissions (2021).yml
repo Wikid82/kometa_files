@@ -1,11 +1,11 @@
 metadata:
 
-  tt13622982: # IMDB id for Star Wars: Visions. Set by Pejamas on MediUX. https://mediux.pro/sets/8085 (TMDb 114478)
-    url_poster: https://api.mediux.pro/assets/af819074-c6fc-4834-8d84-53728aa53459
+  tt13622982: # IMDB id for Star Wars: Visions. Set by Pejamas on MediUX. https://mediux.io/sets/8085 (TMDb 114478)
+    url_poster: https://img.mediux.io/assets/original/af819074-c6fc-4834-8d84-53728aa53459.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/0a9ed410-2084-4e81-bc04-88e42566a8ad
+        url_poster: https://img.mediux.io/assets/original/0a9ed410-2084-4e81-bc04-88e42566a8ad.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/518edd6e-d623-45f4-acb5-428b8222f48b
+        url_poster: https://img.mediux.io/assets/original/518edd6e-d623-45f4-acb5-428b8222f48b.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/66465746-cca7-459b-ad28-7ef9112535f8
+        url_poster: https://img.mediux.io/assets/original/66465746-cca7-459b-ad28-7ef9112535f8.jpg

@@ -4,4 +4,4 @@ collections:
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/223564-the-cell-collection
     url_background: https://image.tmdb.org/t/p/original/s2YI5HKNptBhqrmfFZz2tZxCSJe.jpg
-    url_poster: https://api.mediux.pro/assets/7ddd65b5-ffdf-43b2-8f9b-fc80dd20edb6
+    url_poster: https://img.mediux.io/assets/original/7ddd65b5-ffdf-43b2-8f9b-fc80dd20edb6.png

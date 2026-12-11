@@ -1,7 +1,7 @@
 metadata:
 
-  tt23148340: # IMDB id for Crystal Lake. Set by Pejamas on MediUX. https://mediux.pro/sets/60842 (TMDb 213562)
-    url_poster: https://api.mediux.pro/assets/fed3c812-a962-4e06-b65d-07b77f7b81ea
+  tt23148340: # IMDB id for Crystal Lake. Set by Pejamas on MediUX. https://mediux.io/sets/60842 (TMDb 213562)
+    url_poster: https://img.mediux.io/assets/original/fed3c812-a962-4e06-b65d-07b77f7b81ea.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/00108ff9-0a86-4282-9c6b-4348dc18afc1
+        url_poster: https://img.mediux.io/assets/original/00108ff9-0a86-4282-9c6b-4348dc18afc1.jpg

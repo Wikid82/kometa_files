@@ -1,31 +1,31 @@
 metadata:
 
-  tt0285403: # IMDB id for Scrubs. Set by Pejamas on MediUX. https://mediux.pro/sets/31738 (TMDb 4556)
+  tt0285403: # IMDB id for Scrubs. Set by Pejamas on MediUX. https://mediux.io/sets/31738 (TMDb 4556)
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/247fb7d3-a0fd-4d8a-89bf-90832b2f78f1
+        url_poster: https://img.mediux.io/assets/original/247fb7d3-a0fd-4d8a-89bf-90832b2f78f1.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/5741db75-aebe-416a-a739-99de1aff7c40
+        url_poster: https://img.mediux.io/assets/original/5741db75-aebe-416a-a739-99de1aff7c40.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/7fb27878-4859-4e96-8cb9-71544d390cca
+        url_poster: https://img.mediux.io/assets/original/7fb27878-4859-4e96-8cb9-71544d390cca.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/b20828bc-36fc-47e1-9d3e-6bd16ec2a433
+        url_poster: https://img.mediux.io/assets/original/b20828bc-36fc-47e1-9d3e-6bd16ec2a433.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/77661ad7-1346-481a-abd4-7f41e09fc83d
+        url_poster: https://img.mediux.io/assets/original/77661ad7-1346-481a-abd4-7f41e09fc83d.jpg
       6:
-        url_poster: https://api.mediux.pro/assets/853ad202-04e9-4a78-b0b1-9e4318645726
+        url_poster: https://img.mediux.io/assets/original/853ad202-04e9-4a78-b0b1-9e4318645726.jpg
       7:
-        url_poster: https://api.mediux.pro/assets/b4d254dc-3e7b-46c9-a3e9-e6b7875c9791
+        url_poster: https://img.mediux.io/assets/original/b4d254dc-3e7b-46c9-a3e9-e6b7875c9791.jpg
       8:
-        url_poster: https://api.mediux.pro/assets/58cf964b-ad8e-49c9-9476-f9aaf93bf1a2
+        url_poster: https://img.mediux.io/assets/original/58cf964b-ad8e-49c9-9476-f9aaf93bf1a2.jpg
       9:
-        url_poster: https://api.mediux.pro/assets/33c2270e-8b4c-49cd-9107-1a3e1131c428
+        url_poster: https://img.mediux.io/assets/original/33c2270e-8b4c-49cd-9107-1a3e1131c428.jpg
 
 
-  tt40197357: # IMDB id for Scrubs. Set by Pejamas on MediUX. https://mediux.pro/sets/45244 (TMDb 295778)
-    url_poster: https://api.mediux.pro/assets/e7cb3cf2-d9f7-470d-aca1-22d3d6b711ed
+  tt40197357: # IMDB id for Scrubs. Set by Pejamas on MediUX. https://mediux.io/sets/45244 (TMDb 295778)
+    url_poster: https://img.mediux.io/assets/original/e7cb3cf2-d9f7-470d-aca1-22d3d6b711ed.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/40c4e1af-6ffd-4b7a-9197-cc87142862ba
+        url_poster: https://img.mediux.io/assets/original/40c4e1af-6ffd-4b7a-9197-cc87142862ba.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/1b446cdb-d5cc-43c9-86c6-53a8ae254a6c
+        url_poster: https://img.mediux.io/assets/original/1b446cdb-d5cc-43c9-86c6-53a8ae254a6c.jpg

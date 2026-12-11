@@ -1,9 +1,9 @@
 metadata:
 
-  tt22091076: # IMDB id for High Potential. Set by Pejamas on MediUX. https://mediux.pro/sets/36715 (TMDb 226637)
-    url_poster: https://api.mediux.pro/assets/309cdcd4-51e7-4930-95c3-d8416eba6211
+  tt22091076: # IMDB id for High Potential. Set by Pejamas on MediUX. https://mediux.io/sets/36715 (TMDb 226637)
+    url_poster: https://img.mediux.io/assets/original/309cdcd4-51e7-4930-95c3-d8416eba6211.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/31978850-7349-459e-b2cf-1ae726fe2f2f
+        url_poster: https://img.mediux.io/assets/original/31978850-7349-459e-b2cf-1ae726fe2f2f.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/b2b50f05-ad1d-42f7-bfdf-a32f501dc1aa
+        url_poster: https://img.mediux.io/assets/original/b2b50f05-ad1d-42f7-bfdf-a32f501dc1aa.jpg

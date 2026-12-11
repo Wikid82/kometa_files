@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8543822-bourne
-    url_poster: https://api.mediux.pro/assets/e4bb7f44-9a12-47bf-81d3-a66644bc71af # Poster by Pejamas on MediUX. https://mediux.pro/sets/12742
+    url_poster: https://img.mediux.io/assets/original/e4bb7f44-9a12-47bf-81d3-a66644bc71af.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/12742

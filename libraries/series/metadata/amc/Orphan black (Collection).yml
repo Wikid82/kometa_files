@@ -1,24 +1,24 @@
 metadata:
 
-  tt2234222: # IMDB id for Orphan Black. Set by Pejamas on MediUX. https://mediux.pro/sets/13544 (TMDb 56296)
-    url_poster: https://api.mediux.pro/assets/ba21b341-9953-4964-a7ed-72bb5139531a
+  tt2234222: # IMDB id for Orphan Black. Set by Pejamas on MediUX. https://mediux.io/sets/13544 (TMDb 56296)
+    url_poster: https://img.mediux.io/assets/original/ba21b341-9953-4964-a7ed-72bb5139531a.jpg
     seasons:
       0:
-        url_poster: https://api.mediux.pro/assets/a206d595-4e30-45c2-96a8-e8e8141982c9
+        url_poster: https://img.mediux.io/assets/original/a206d595-4e30-45c2-96a8-e8e8141982c9.jpg
       1:
-        url_poster: https://api.mediux.pro/assets/1d2c2f3b-a230-4a6f-9297-58bea0aae6bc
+        url_poster: https://img.mediux.io/assets/original/1d2c2f3b-a230-4a6f-9297-58bea0aae6bc.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/5283a9a0-205b-4778-9fff-8627288280c6
+        url_poster: https://img.mediux.io/assets/original/5283a9a0-205b-4778-9fff-8627288280c6.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/dded7dac-b5d7-499f-ad4f-7fbb7905f0cb
+        url_poster: https://img.mediux.io/assets/original/dded7dac-b5d7-499f-ad4f-7fbb7905f0cb.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/8148218e-5c03-4004-9017-c22c92b7a24d
+        url_poster: https://img.mediux.io/assets/original/8148218e-5c03-4004-9017-c22c92b7a24d.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/34b63d49-436b-46ca-aaf0-9ffc870aa54f
+        url_poster: https://img.mediux.io/assets/original/34b63d49-436b-46ca-aaf0-9ffc870aa54f.jpg
 
 
-  tt10016724: # IMDB id for Orphan Black: Echoes. Set by Pejamas on MediUX. https://mediux.pro/sets/2505 (TMDb 206916)
-    url_poster: https://api.mediux.pro/assets/3888c493-8ad0-4163-b9b0-8b0ff0acd57d
+  tt10016724: # IMDB id for Orphan Black: Echoes. Set by Pejamas on MediUX. https://mediux.io/sets/2505 (TMDb 206916)
+    url_poster: https://img.mediux.io/assets/original/3888c493-8ad0-4163-b9b0-8b0ff0acd57d.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/5b67de71-642d-4081-a555-527c2bcbd2b2
+        url_poster: https://img.mediux.io/assets/original/5b67de71-642d-4081-a555-527c2bcbd2b2.jpg

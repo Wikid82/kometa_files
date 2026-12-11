@@ -1,11 +1,11 @@
 metadata:
 
-  tt12708542: # IMDB id for Star Wars: The Bad Batch. Set by Pejamas on MediUX. https://mediux.pro/sets/8079 (TMDb 105971)
-    url_poster: https://api.mediux.pro/assets/7ce3a061-7913-42c7-84d6-80da8045192b
+  tt12708542: # IMDB id for Star Wars: The Bad Batch. Set by Pejamas on MediUX. https://mediux.io/sets/8079 (TMDb 105971)
+    url_poster: https://img.mediux.io/assets/original/7ce3a061-7913-42c7-84d6-80da8045192b.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/8d34a37e-5ebd-4e09-80fa-b8d53f9b9f26
+        url_poster: https://img.mediux.io/assets/original/8d34a37e-5ebd-4e09-80fa-b8d53f9b9f26.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/8d6e994c-90c5-478c-ba6c-cce7ee866045
+        url_poster: https://img.mediux.io/assets/original/8d6e994c-90c5-478c-ba6c-cce7ee866045.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/e6bbc867-5e21-40ec-b1f1-92ca08358200
+        url_poster: https://img.mediux.io/assets/original/e6bbc867-5e21-40ec-b1f1-92ca08358200.jpg

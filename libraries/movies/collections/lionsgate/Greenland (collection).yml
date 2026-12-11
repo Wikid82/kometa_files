@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/840465-greenland-collection
-    url_poster: https://api.mediux.pro/assets/b00cb154-b97c-4284-aa1f-bc207f149eb1 # Poster by Pejamas on MediUX. https://mediux.pro/sets/42406
+    url_poster: https://img.mediux.io/assets/original/b00cb154-b97c-4284-aa1f-bc207f149eb1.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/42406

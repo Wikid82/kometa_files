@@ -1,15 +1,15 @@
 metadata:
 
-  tt10986410: # IMDB id for Ted Lasso. Set by Pejamas on MediUX. https://mediux.pro/sets/58071 (TMDb 97546)
-    url_poster: https://api.mediux.pro/assets/3c6288fa-aec4-49e8-8b2f-57c5609c229c
+  tt10986410: # IMDB id for Ted Lasso. Set by Pejamas on MediUX. https://mediux.io/sets/58071 (TMDb 97546)
+    url_poster: https://img.mediux.io/assets/original/3c6288fa-aec4-49e8-8b2f-57c5609c229c.jpg
     seasons:
       0:
-        url_poster: https://api.mediux.pro/assets/0cfa2669-0841-4ec7-aadc-7e001e6c0134
+        url_poster: https://img.mediux.io/assets/original/0cfa2669-0841-4ec7-aadc-7e001e6c0134.jpg
       1:
-        url_poster: https://api.mediux.pro/assets/5813388d-1d49-4ee9-b4ca-b14e502c0674
+        url_poster: https://img.mediux.io/assets/original/5813388d-1d49-4ee9-b4ca-b14e502c0674.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/10499a51-bebe-45c6-800d-b1953a57f1f2
+        url_poster: https://img.mediux.io/assets/original/10499a51-bebe-45c6-800d-b1953a57f1f2.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/208461c2-668b-49f7-85e6-d60ceaf95aa3
+        url_poster: https://img.mediux.io/assets/original/208461c2-668b-49f7-85e6-d60ceaf95aa3.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/32d6b45c-d4ab-4c07-92cf-28660b5068b2
+        url_poster: https://img.mediux.io/assets/original/32d6b45c-d4ab-4c07-92cf-28660b5068b2.jpg

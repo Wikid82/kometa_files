@@ -4,5 +4,5 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/735127-extraction-collection
-    url_poster: https://api.mediux.pro/assets/039138da-b583-47bd-a1aa-25f9d5641d73
-    # Extraction Collection Poster by Pejamas on MediUX. https://mediux.pro/sets/9238
+    url_poster: https://img.mediux.io/assets/original/039138da-b583-47bd-a1aa-25f9d5641d73.jpg
+    # Extraction Collection Poster by Pejamas on MediUX. https://mediux.io/sets/9238

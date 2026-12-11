@@ -1,47 +1,47 @@
 metadata:
 
-  tt0773262: # IMDB id for Dexter. Set by Praythea on MediUX. https://mediux.pro/sets/2298 (TMDb 1405)
-    url_poster: https://api.mediux.pro/assets/c0ba8682-15eb-4147-b7fb-47d939161d0f
+  tt0773262: # IMDB id for Dexter. Set by Praythea on MediUX. https://mediux.io/sets/2298 (TMDb 1405)
+    url_poster: https://img.mediux.io/assets/original/c0ba8682-15eb-4147-b7fb-47d939161d0f.jpg
     seasons:
       0:
-        url_poster: https://api.mediux.pro/assets/eebf9f45-1f78-415f-b683-0548961d9e1c
+        url_poster: https://img.mediux.io/assets/original/eebf9f45-1f78-415f-b683-0548961d9e1c.jpg
       1:
-        url_poster: https://api.mediux.pro/assets/4ae87372-781e-4d9c-9650-6b8ca5658c24
+        url_poster: https://img.mediux.io/assets/original/4ae87372-781e-4d9c-9650-6b8ca5658c24.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/1081cd62-64ad-40e2-9344-85f382c599c7
+        url_poster: https://img.mediux.io/assets/original/1081cd62-64ad-40e2-9344-85f382c599c7.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/d7316272-8abb-46d6-854b-38cc5e21afea
+        url_poster: https://img.mediux.io/assets/original/d7316272-8abb-46d6-854b-38cc5e21afea.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/f726a052-2924-4ef5-8b0e-8a426fffa4c2
+        url_poster: https://img.mediux.io/assets/original/f726a052-2924-4ef5-8b0e-8a426fffa4c2.jpg
       5:
-        url_poster: https://api.mediux.pro/assets/d902388d-8ee3-455b-9b8b-ed8890ab4476
+        url_poster: https://img.mediux.io/assets/original/d902388d-8ee3-455b-9b8b-ed8890ab4476.jpg
       6:
-        url_poster: https://api.mediux.pro/assets/7c6e58e3-15a7-4ec0-b087-ea82926cf5ef
+        url_poster: https://img.mediux.io/assets/original/7c6e58e3-15a7-4ec0-b087-ea82926cf5ef.jpg
       7:
-        url_poster: https://api.mediux.pro/assets/5a6b7195-cc0a-45f9-bbed-d95bbf2a191c
+        url_poster: https://img.mediux.io/assets/original/5a6b7195-cc0a-45f9-bbed-d95bbf2a191c.jpg
       8:
-        url_poster: https://api.mediux.pro/assets/1af3ffd5-5c11-4f6f-9134-1cb89e23eab4
+        url_poster: https://img.mediux.io/assets/original/1af3ffd5-5c11-4f6f-9134-1cb89e23eab4.jpg
 
 
-  tt14164730: # IMDB id for Dexter: New Blood. Set by Praythea on MediUX. https://mediux.pro/sets/2300 (TMDb 131927)
-    url_poster: https://api.mediux.pro/assets/65557dbc-262b-4dc8-a2e2-960b2b9a95e0
+  tt14164730: # IMDB id for Dexter: New Blood. Set by Praythea on MediUX. https://mediux.io/sets/2300 (TMDb 131927)
+    url_poster: https://img.mediux.io/assets/original/65557dbc-262b-4dc8-a2e2-960b2b9a95e0.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/7c50fb63-663f-4d62-8498-1689821e7912
+        url_poster: https://img.mediux.io/assets/original/7c50fb63-663f-4d62-8498-1689821e7912.jpg
 
 
-  tt32252772: # IMDB id for Dexter: Original Sin. Set by Praythea on MediUX. https://mediux.pro/sets/29179 (TMDb 219937)
-    url_poster: https://api.mediux.pro/assets/f2d1afc6-04ee-4e7f-954d-ac71b8fa3391
-    url_background: https://api.mediux.pro/assets/40ee0513-d700-4e3f-aba5-1ef0f5c2f65a
+  tt32252772: # IMDB id for Dexter: Original Sin. Set by Praythea on MediUX. https://mediux.io/sets/29179 (TMDb 219937)
+    url_poster: https://img.mediux.io/assets/original/f2d1afc6-04ee-4e7f-954d-ac71b8fa3391.jpg
+    url_background: https://img.mediux.io/assets/original/40ee0513-d700-4e3f-aba5-1ef0f5c2f65a.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/cdc7c553-759a-4e21-b383-8851e6712ee6
+        url_poster: https://img.mediux.io/assets/original/cdc7c553-759a-4e21-b383-8851e6712ee6.jpg
 
 
-  tt33043892: # IMDB id for Dexter: Resurrection. Set by Praythea on MediUX. https://mediux.pro/sets/35206 (TMDb 259909)
-    url_poster: https://api.mediux.pro/assets/5cc7fccf-8379-4b59-8044-768048312f37
+  tt33043892: # IMDB id for Dexter: Resurrection. Set by Praythea on MediUX. https://mediux.io/sets/35206 (TMDb 259909)
+    url_poster: https://img.mediux.io/assets/original/5cc7fccf-8379-4b59-8044-768048312f37.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/36b654a1-0f63-4376-a817-1d113e7e32ee
+        url_poster: https://img.mediux.io/assets/original/36b654a1-0f63-4376-a817-1d113e7e32ee.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/83aca10c-a628-4a65-bddd-d053bab21a1e
+        url_poster: https://img.mediux.io/assets/original/83aca10c-a628-4a65-bddd-d053bab21a1e.jpg

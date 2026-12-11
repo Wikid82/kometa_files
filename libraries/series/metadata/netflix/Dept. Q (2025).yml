@@ -1,7 +1,7 @@
 metadata:
 
-  tt27995114: # IMDB id for Dept. Q. Set by Pejamas on MediUX. https://mediux.pro/sets/33409 (TMDb 245703)
-    url_poster: https://api.mediux.pro/assets/f9f05e57-9c70-4d6b-98ae-232e6b727a07
+  tt27995114: # IMDB id for Dept. Q. Set by Pejamas on MediUX. https://mediux.io/sets/33409 (TMDb 245703)
+    url_poster: https://img.mediux.io/assets/original/f9f05e57-9c70-4d6b-98ae-232e6b727a07.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/70db797c-b098-4e5d-a3f1-dd444c015d57
+        url_poster: https://img.mediux.io/assets/original/70db797c-b098-4e5d-a3f1-dd444c015d57.jpg

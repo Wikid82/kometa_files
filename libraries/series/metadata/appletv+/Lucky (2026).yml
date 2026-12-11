@@ -1,7 +1,7 @@
 metadata:
  
-  tt34866681: # IMDB id for Lucky. Set by Pejamas on MediUX. https://mediux.pro/sets/57030 (TMDb 278624)
-    url_poster: https://api.mediux.pro/assets/86523b2c-3f7e-4552-a0a6-092eb58685cf
+  tt34866681: # IMDB id for Lucky. Set by Pejamas on MediUX. https://mediux.io/sets/57030 (TMDb 278624)
+    url_poster: https://img.mediux.io/assets/original/86523b2c-3f7e-4552-a0a6-092eb58685cf.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/778ce761-b511-4a97-b636-0388480ccccc
+        url_poster: https://img.mediux.io/assets/original/778ce761-b511-4a97-b636-0388480ccccc.jpg

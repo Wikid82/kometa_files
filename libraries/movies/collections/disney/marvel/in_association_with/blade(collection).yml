@@ -3,4 +3,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_collection_details: https://www.themoviedb.org/collection/735-blade-collection
-    url_poster: https://api.mediux.pro/assets/e8281d77-b132-43a3-8f2c-2ec0b1168a52
+    url_poster: https://img.mediux.io/assets/original/e8281d77-b132-43a3-8f2c-2ec0b1168a52.jpg

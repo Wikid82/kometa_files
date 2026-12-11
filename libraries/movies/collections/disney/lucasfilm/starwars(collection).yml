@@ -4,4 +4,4 @@ collections:
     collection_mode: hide_items
     collection_order: release
     tmdb_list_details: https://www.themoviedb.org/list/8716073-star-wars-franchise
-    url_poster: https://api.mediux.pro/assets/4ac7ba4c-51a7-4ae9-94f9-0e876045d87f # Poster by Pejamas on MediUX. https://mediux.pro/sets/8077
+    url_poster: https://img.mediux.io/assets/original/4ac7ba4c-51a7-4ae9-94f9-0e876045d87f.jpg # Poster by Pejamas on MediUX. https://mediux.io/sets/8077

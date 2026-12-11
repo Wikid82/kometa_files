@@ -1,13 +1,13 @@
 metadata:
 
-  tt9288030: # IMDB id for Reacher. Set by Pejamas on MediUX. https://mediux.pro/sets/2517 (TMDb 108978)
-    url_poster: https://api.mediux.pro/assets/40a8a531-3f28-4957-8dbd-ba923feb7aec
+  tt9288030: # IMDB id for Reacher. Set by Pejamas on MediUX. https://mediux.io/sets/2517 (TMDb 108978)
+    url_poster: https://img.mediux.io/assets/original/40a8a531-3f28-4957-8dbd-ba923feb7aec.jpg
     seasons:
       1:
-        url_poster: https://api.mediux.pro/assets/19cea402-639a-49ec-b279-4317ba8cb472
+        url_poster: https://img.mediux.io/assets/original/19cea402-639a-49ec-b279-4317ba8cb472.jpg
       2:
-        url_poster: https://api.mediux.pro/assets/724ab763-0e30-4ac5-a033-595d199e88b9
+        url_poster: https://img.mediux.io/assets/original/724ab763-0e30-4ac5-a033-595d199e88b9.jpg
       3:
-        url_poster: https://api.mediux.pro/assets/1c821f96-0c6f-42b1-85cd-da74f952691e
+        url_poster: https://img.mediux.io/assets/original/1c821f96-0c6f-42b1-85cd-da74f952691e.jpg
       4:
-        url_poster: https://api.mediux.pro/assets/46e7b5a0-dbda-4c6c-94f0-7844035d5bf8
+        url_poster: https://img.mediux.io/assets/original/46e7b5a0-dbda-4c6c-94f0-7844035d5bf8.jpg
