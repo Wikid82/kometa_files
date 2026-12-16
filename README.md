@@ -6,17 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="https://kometa.wiki/en/latest/" title="Kometa"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/kometa.png" alt="Kometa" width="60" height="60"></a>
-</p>
-<p align="center">
-  <a href="https://mediux.pro/" title="MediUX"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/mediux.webp" alt="MediUX" width="40" height="40"></a>
-  <a href="https://www.themoviedb.org/" title="TMDB"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/tmdb.svg" alt="TMDB" width="40" height="40"></a>
-  <a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/visual-studio-code.webp" alt="Visual Studio Code" width="40" height="40"></a>
-  <a href="https://getartcraft.com/" title="GIMP"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/artcraft.webp" alt="ArtCraft" width="40" height="40"></a>
-</p>
-<p align="center">
-  <a href="https://radarr.video" title="Radarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/radarr.svg" alt="Radarr" width="30" height="30"></a>
-  <a href="https://sonarr.tv" title="Sonarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/sonarr.svg" alt="Sonarr" width="30" height="30"></a>
+  <a href="https://kometa.wiki/en/latest/" title="Kometa"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/kometa.png" alt="Kometa"></a>
+  <a href="https://mediux.pro/" title="MediUX"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/mediux.webp" alt="MediUX"></a>
+  <a href="https://www.themoviedb.org/" title="TMDB"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/tmdb.svg" alt="TMDB"></a>
+  <a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/visual-studio-code.webp" alt="Visual Studio Code""></a>
+  <a href="https://getartcraft.com/" title="GIMP"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/artcraft.webp" alt="ArtCraft"></a>
+  <a href="https://radarr.video" title="Radarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/radarr.svg" alt="Radarr"></a>
+  <a href="https://sonarr.tv" title="Sonarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/sonarr.svg" alt="Sonarr"></a>
 </p>
 
 Table of Contents
