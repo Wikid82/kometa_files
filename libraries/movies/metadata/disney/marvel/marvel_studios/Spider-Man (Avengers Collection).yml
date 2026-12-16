@@ -1,0 +1,22 @@
+# Spider-Man (Avengers) Collection Set
+metadata:
+  movie-315635-set-3139:
+    run_definition: "movie"
+    match:
+      mapping_id: 315635
+    url_poster: "https://img.mediux.io/assets/jpg/32a0039e-49d8-4bde-855a-12e2dca9896d.jpg"
+  movie-429617-set-3139:
+    run_definition: "movie"
+    match:
+      mapping_id: 429617
+    url_poster: "https://img.mediux.io/assets/jpg/74230ad8-3112-4744-b9b9-53733f0dccd3.jpg"
+  movie-634649-set-3139:
+    run_definition: "movie"
+    match:
+      mapping_id: 634649
+    url_poster: "https://img.mediux.io/assets/jpg/ba8c23ef-cc72-4973-9bdc-8df65adfba1e.jpg"
+  movie-969681-set-3139:
+    run_definition: "movie"
+    match:
+      mapping_id: 969681
+    url_poster: "https://img.mediux.io/assets/jpg/32448e11-0e2d-4d8b-bdb7-137fef4e0fcd.jpg"
