@@ -1,4 +1,7 @@
+# The Bob's Burgers Movie (2022) · Set #58152
 metadata:
-  504827: # The Bobs Burgers Movie (2022)
-    url_poster: https://theposterdb.com/api/assets/262615
-    url_background: https://image.tmdb.org/t/p/original/rQccrEIXtZr7KZHwcy9a3QFHGdQ.jpg
+  movie-504827-set-58152:
+    run_definition: "movie"
+    match:
+      mapping_id: 504827
+    url_poster: "https://img.mediux.io/assets/jpg/b59d355a-3cb7-451b-881d-2aa6226866c3.jpg"
