@@ -1,0 +1,17 @@
+# Eastrail 177 Boxset · Boxset #533 (Set #11311, Set #11315, Set #11318)
+metadata:
+  movie-450465-boxset-533:
+    run_definition: "movie"
+    match:
+      mapping_id: 450465
+    url_poster: "https://img.mediux.io/assets/jpg/7dd36426-94f1-4264-a181-d3f545347e46.jpg"
+  movie-381288-boxset-533:
+    run_definition: "movie"
+    match:
+      mapping_id: 381288
+    url_poster: "https://img.mediux.io/assets/jpg/f3aacc73-d1e6-4792-949e-94720e72eb46.jpg"
+  movie-9741-boxset-533:
+    run_definition: "movie"
+    match:
+      mapping_id: 9741
+    url_poster: "https://img.mediux.io/assets/jpg/dc0daddd-61b7-4867-9792-3c8f313368f8.jpg"
