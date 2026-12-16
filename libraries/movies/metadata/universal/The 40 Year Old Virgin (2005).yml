@@ -1,3 +1,7 @@
+# The 40 Year-Old Virgin (2005) · Set #46243
 metadata:
-  6957: # The 40 Year Old Virgin (2005) 
-    url_poster: https://theposterdb.com/api/assets/21896
+  movie-6957-set-46243:
+    run_definition: "movie"
+    match:
+      mapping_id: 6957
+    url_poster: "https://img.mediux.io/assets/jpg/29c6128a-ec88-4360-8964-a9766236cd93.jpg"
