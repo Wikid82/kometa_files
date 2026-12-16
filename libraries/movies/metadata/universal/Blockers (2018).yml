@@ -1,3 +1,7 @@
+# Blockers (2018) · Set #41507
 metadata:
-  437557: # Blockers (2018) 
-    url_poster: https://theposterdb.com/api/assets/368924
+  movie-437557-set-41507:
+    run_definition: "movie"
+    match:
+      mapping_id: 437557
+    url_poster: "https://img.mediux.io/assets/jpg/59d6007e-2bc4-42a7-a53e-280217b12a14.jpg"
