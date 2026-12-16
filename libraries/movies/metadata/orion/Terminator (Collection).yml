@@ -1,19 +1,32 @@
+# The Terminator Collection (1984) · Poster Set #10551 by Pajamas
 metadata:
-  The Terminator:
-    mapping_id: 218
-    url_poster: https://theposterdb.com/api/assets/13195
-  Terminator 2 Judgment Day:
-    mapping_id: 280
-    url_poster: https://theposterdb.com/api/assets/13196
-  Terminator 3 Rise of the Machines:
-    mapping_id: 296
-    url_poster: https://theposterdb.com/api/assets/13197
-  Terminator Salvation:
-    mapping_id: 534
-    url_poster: https://theposterdb.com/api/assets/13198
-  Terminator Genisys:
-    mapping_id: 87101
-    url_poster: https://theposterdb.com/api/assets/13199
-  Terminator Dark Fate:
-    mapping_id: 290859
-    url_poster: https://theposterdb.com/api/assets/13200
+  movie-218-set-10551:
+    run_definition: "movie"
+    match:
+      mapping_id: 218
+    url_poster: "https://img.mediux.io/assets/jpg/8629e2b2-b0b0-44ec-b326-c0ce64f2ce53.jpg"
+  movie-280-set-10551:
+    run_definition: "movie"
+    match:
+      mapping_id: 280
+    url_poster: "https://img.mediux.io/assets/jpg/08d98149-a03f-4775-b94e-55c360e060f9.jpg"
+  movie-296-set-10551:
+    run_definition: "movie"
+    match:
+      mapping_id: 296
+    url_poster: "https://img.mediux.io/assets/jpg/34d44aba-dfe2-40fd-989b-49037fd26f26.jpg"
+  movie-534-set-10551:
+    run_definition: "movie"
+    match:
+      mapping_id: 534
+    url_poster: "https://img.mediux.io/assets/jpg/9905daf4-75e8-4660-b8f6-13fc9a9643ae.jpg"
+  movie-87101-set-10551:
+    run_definition: "movie"
+    match:
+      mapping_id: 87101
+    url_poster: "https://img.mediux.io/assets/jpg/99a208d0-4b1b-4cfd-bfad-8756ed020db9.jpg"
+  movie-290859-set-10551:
+    run_definition: "movie"
+    match:
+      mapping_id: 290859
+    url_poster: "https://img.mediux.io/assets/jpg/e4d26f68-6d85-460f-bcd9-38fa2e787f82.jpg"
