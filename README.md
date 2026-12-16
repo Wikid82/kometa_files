@@ -10,7 +10,7 @@
   <a href="https://mediux.pro/" title="MediUX"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/mediux.webp" alt="MediUX" width="60" height="60"></a>
   <a href="https://www.themoviedb.org/" title="TMDB"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/tmdb.svg" alt="TMDB" width="60" height="60"></a>
   <a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/visual-studio-code.webp" alt="Visual Studio Code"" width="60" height="60"></a>
-  <a href="https://getartcraft.com/" title="GIMP"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/artcraft.webp" alt="ArtCraft" width="60" height="60"></a>
+  <a href="https://getartcraft.com/" title="ArtCraft"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/artcraft.webp" alt="ArtCraft" width="60" height="60"></a>
   <a href="https://radarr.video" title="Radarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/radarr.svg" alt="Radarr" width="60" height="60"></a>
   <a href="https://sonarr.tv" title="Sonarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/sonarr.svg" alt="Sonarr" width="60" height="60"></a>
 </p>
