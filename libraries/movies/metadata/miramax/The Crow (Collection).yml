@@ -1,0 +1,29 @@
+# The Crow Collection (1994) · Set #42857
+metadata:
+  movie-9456-set-42857:
+    run_definition: "movie"
+    match:
+      mapping_id: 9456
+    url_poster: "https://img.mediux.io/assets/jpg/32c85cf3-5d71-4629-a3bf-3d07bca88b87.jpg"
+  movie-9495-set-42857:
+    run_definition: "movie"
+    match:
+      mapping_id: 9495
+    url_poster: "https://img.mediux.io/assets/jpg/80ace7c9-9788-4354-b87e-a7e885004d8a.jpg"
+  movie-10546-set-42857:
+    run_definition: "movie"
+    match:
+      mapping_id: 10546
+    url_poster: "https://img.mediux.io/assets/jpg/a424d7dc-cb94-4aad-8195-3e5814032366.jpg"
+  movie-16456-set-42857:
+    run_definition: "movie"
+    match:
+      mapping_id: 16456
+    url_poster: "https://img.mediux.io/assets/jpg/5d52d3c3-2982-476c-bdf9-28dc3ee6f28f.jpg"
+
+# The Crow (2024) · Set #22401
+  movie-957452-set-22401:
+    run_definition: "movie"
+    match:
+      mapping_id: 957452
+    url_poster: "https://img.mediux.io/assets/jpg/92ffcef9-52c5-4d88-aa97-c735ea351a01.jpg"
