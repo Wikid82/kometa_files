@@ -1,42 +1,23 @@
+<!-- markdownlint-disable MD033 MD041 -->
+<h1 align="center">KOMETA_FILES</h1>
+
 <p align="center">
-    <h1 align="center">KOMETA_FILES</h1>
+  <em>Built with these tools and technologies:</em>
 </p>
 
 <p align="center">
-	<!-- Shields.io badges disabled, using skill icons. --></p>
-<p align="center">
-		<em>Built with these tools and technologies:</em>
+  <a href="https://kometa.wiki/en/latest/" title="Kometa"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/kometa.png" alt="Kometa" width="60" height="60"></a>
 </p>
 <p align="center">
-	<a href="https://kometa.wiki/en/latest/" title="Kometa">
-		<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/kometa.png" width="60" height="60"></a>
-
-<br>
-	<a href="https://mediux.pro/" title="MediUX">
-	<img src="https://mediux.pro/mediux.svg" width="40" height="40"></a>
- 
-  <a href="https://www.themoviedb.org/" title="TMDB">
-	<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/tmdb.svg" width="40" height="40"></a>
-  <a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="40" height="40"></a>
-   <a href="https://gimp.org" title="GIMP"><img src="https://raw.githubusercontent.com/Wikid82/kometa_files/refs/heads/main/images/.readme/gimp.webp" width="40" height="40"></a>
-
-
-
-<br>
-  <a href="https://radarr.video" title="Radarr">
-		<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/radarr.svg" width="30" height="30"></a>
-	<a href="https://sonarr.tv" title="Sonarr">
-		<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/sonarr.svg" width="30" height="30"></a>
-  <a href="https://www.thetvdb.com" title="TVDB">
-	<img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/tvdb.svg" width="30" height="30"></a>
- 	<a href="https://canva.com/" title="Canva"><img src="https://raw.githubusercontent.com/Wikid82/kometa_files/refs/heads/main/images/.readme/canva.webp" width="30" height="30"></a>
-  <a href="https://theposterdb.com" title="ThePosterDB">
-	<img src="https://theposterdb.com/assets/logos/icon/color.svg" width="30" height="30"></a>
-  <a href="https://fanart.tv/" title="FanArt.tv">
-	<img src="https://raw.githubusercontent.com/Wikid82/kometa_files/refs/heads/main/images/.readme/fanart.webp" width="30" height="30"></a>
-
-
-<br>
+  <a href="https://mediux.pro/" title="MediUX"><img src="https://mediux.pro/mediux.svg" alt="MediUX" width="40" height="40"></a>
+  <a href="https://www.themoviedb.org/" title="TMDB"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/tmdb.svg" alt="TMDB" width="40" height="40"></a>
+  <a href="https://code.visualstudio.com" title="Visual Studio Code"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" alt="Visual Studio Code" width="40" height="40"></a>
+  <a href="https://gimp.org" title="GIMP"><img src="https://raw.githubusercontent.com/Wikid82/kometa_files/refs/heads/main/images/.readme/gimp.webp" alt="GIMP" width="40" height="40"></a>
+</p>
+<p align="center">
+  <a href="https://radarr.video" title="Radarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/radarr.svg" alt="Radarr" width="30" height="30"></a>
+  <a href="https://sonarr.tv" title="Sonarr"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/sonarr.svg" alt="Sonarr" width="30" height="30"></a>
+</p>
 
 Table of Contents
 
@@ -44,8 +25,8 @@ Table of Contents
 - [👾 Features](#-features)
 - [📂 Repository Structure](#-repository-structure)
 - [🚀 Getting Started](#-getting-started)
-    - [🔖 Prerequisites](#-prerequisites)
-    - [📦 Installation](#-installation)
+  - [🔖 Prerequisites](#-prerequisites)
+  - [📦 Kometa Configuration](#-kometa-configuration)
 - [🤝 Contributing](#-contributing)
 - [🙌 Acknowledgments](#-acknowledgments)
 
@@ -91,14 +72,12 @@ Table of Contents
 
 ### 🔖 Prerequisites
 
- <a href="https://www.plex.tv/personal-media-server/" title="Kometa">**Plex Media Server**</a>
-
- <a href="https://kometa.wiki/en/latest/" title="Kometa">**Kometa**</a>
+- [**Plex Media Server**](https://www.plex.tv/personal-media-server/)
+- [**Kometa**](https://kometa.wiki/en/latest/)
 
 ### 📦 Kometa Configuration
 
-<a href="https://github.com/Wikid82/kometa_files/blob/main/config.yml" title="Sample Kometa Config File">**Sample Kometa Config File**</a>
-
+- [**Sample Kometa Config File**](https://github.com/Wikid82/kometa_files/blob/main/config.yml)
 
 ## Kometa MediUX Resolver (fast-runner)
 
@@ -108,7 +87,7 @@ additions to existing Kometa metadata YAML files.
 
 Quick usage (from repository root):
 
-```
+```sh
 # dry-run
 python3 scripts/kometa_mediux_resolver/kometa_mediux_resolver.py --root . --output /tmp/changes.json
 
@@ -120,11 +99,10 @@ scripts/kometa-resolver --root . --apply --require-probe-ok --output /tmp/change
 ```
 
 Notes:
+
 - The resolver updates existing metadata files only; it will not create new files.
 - For Docker usage, mount the folder containing your Kometa YAMLs and pass that
   mount path to `--root` so the tool can modify files in-place.
-
-
 
 ## 🤝 Contributing
 
@@ -133,11 +111,12 @@ Contributions are welcome! Here are several ways you can contribute:
 - **[Report Issues](https://github.com/Wikid82/kometa_files/issues)**: Submit bugs found or log feature requests for the `kometa_files` project.
 - **[Join the Discussions](https://github.com/Wikid82/kometa_files/discussions)**: Share your insights, provide feedback, or ask questions.
 
+<details>
 <summary>Contributor Graph</summary>
 <br>
 <p align="left">
-   <a href="https://github.com{/Wikid82/kometa_files/}graphs/contributors">
-      <img src="https://contrib.rocks/image?repo=Wikid82/kometa_files">
+   <a href="https://github.com/Wikid82/kometa_files/graphs/contributors">
+      <img src="https://contrib.rocks/image?repo=Wikid82/kometa_files" alt="Contributor graph">
    </a>
 </p>
 </details>
@@ -146,9 +125,9 @@ Contributions are welcome! Here are several ways you can contribute:
 
 ## 🙌 Acknowledgments
 
-- Readme built with <a href="https://readme-ai.streamlit.app">ReadMe.AI</a> 
+- Readme built with <a href="https://readme-ai.streamlit.app">ReadMe.AI</a>
 
 ---
 <p align="center"><a href="https://www.buymeacoffee.com/Wikid82" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a></p>
 
-<p style="font-size: 50%;" align="center"> Support is not necessary, but greatly appriciated. It goes to expanding the server to test requests. If you fave a request,  <a href="https://github.com/Wikid82/kometa_files/issues"> submit it here. </p></a>
+<p style="font-size: 50%;" align="center"> Support is not necessary, but greatly appriciated. It goes to expanding the server to test requests. If you fave a request,  <a href="https://github.com/Wikid82/kometa_files/issues"> submit it here.</a></p>
