@@ -1,13 +1,17 @@
+# Star Trek: Alternate Reality Collection (2009) · Set #7861
 metadata:
-  Star Trek:
-    mapping_id: 13475
-    url_poster: https://theposterdb.com/api/assets/72254
-  Star Trek Into Darkness:
-    mapping_id: 54138
-    url_poster: https://theposterdb.com/api/assets/72255
-  Star Trek Beyond:
-    mapping_id: 188927
-    url_poster: https://theposterdb.com/api/assets/72256
-#  Untitled Star Trek 4:
-#    mapping_id: 467903
-#    url_poster:
+  movie-13475-set-7861:
+    run_definition: "movie"
+    match:
+      mapping_id: 13475
+    url_poster: "https://img.mediux.io/assets/jpg/31b9db60-2ffa-48fd-a07e-262db0b27a4a.jpg"
+  movie-54138-set-7861:
+    run_definition: "movie"
+    match:
+      mapping_id: 54138
+    url_poster: "https://img.mediux.io/assets/jpg/1f705c4c-169b-43c5-b9f4-364016f0e1d2.jpg"
+  movie-188927-set-7861:
+    run_definition: "movie"
+    match:
+      mapping_id: 188927
+    url_poster: "https://img.mediux.io/assets/jpg/c32313a4-dca1-4726-9b56-76703383d52b.jpg"
