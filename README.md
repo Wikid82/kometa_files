@@ -61,7 +61,7 @@ Table of Contents
     │         └── overlays    
     ├── playlists
     ├── README.md 
-    └── config.yml.template
+    └── config.yml
 ```
 
 ## 🚀 Getting Started

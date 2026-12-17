@@ -1,0 +1,33 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml jsonschema
+
+      - name: Validate metadata files against the schema
+        run: |
+          echo "::add-matcher::.github/validate-matcher.json"
+          python3 .vscode/validate_metadata.py
+          echo "::remove-matcher owner=kometa-validate::"
+
+      # Warn-only for now: config.yml lists folders that exist on the server
+      # but have no files in git yet. Drop --warn-only to make misses fail.
+      - name: Check config.yml paths exist in the repo
+        run: python3 .github/scripts/check_config_paths.py --warn-only
