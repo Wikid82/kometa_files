@@ -1,4 +1,7 @@
+# How to Rob a Bank (2026) Set
 metadata:
-
-  1tt35866986: # IMDB id for How to Rob a Bank (2026) Poster by ciners on MediUX. https://mediux.io/sets/55938
-    url_poster: https://img.mediux.io/assets/original/68a12e2d-c758-408c-89c0-382723420f1d.png
+  movie-1437511-set-87508:
+    run_definition: "movie"
+    match:
+      mapping_id: 1437511
+    url_poster: "https://img.mediux.io/assets/jpg/f43d1c18-0565-4252-9136-78cc9ca897f3.jpg"
