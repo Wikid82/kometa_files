@@ -7,24 +7,18 @@ libraries:
 #    - default: universe
 #    - default: franchise
 #    - default: resolution
-    - folder: /config/kometa_files/libraries/movies/collections/a24
-    - folder: /config/kometa_files/libraries/movies/collections/bluesky_animation
 #    - folder: /config/kometa_files/libraries/movies/collections/brainstorm
 #    - folder: /config/kometa_files/libraries/movies/collections/buena_vista
 #    - folder: /config/kometa_files/libraries/movies/collections/columbia
     - folder: /config/kometa_files/libraries/movies/collections/dc
-    - folder: /config/kometa_files/libraries/movies/collections/dc/dceu
+    - folder: /config/kometa_files/libraries/movies/collections/disney
 #    - folder: /config/kometa_files/libraries/movies/collections/disney/20th_century_studios
-    - folder: /config/kometa_files/libraries/movies/collections/disney/animation
-    - folder: /config/kometa_files/libraries/movies/collections/disney/live_action
     - folder: /config/kometa_files/libraries/movies/collections/disney/lucasfilm
     - folder: /config/kometa_files/libraries/movies/collections/disney/marvel/in_association_with
     - folder: /config/kometa_files/libraries/movies/collections/disney/marvel/marvel_studios
     - folder: /config/kometa_files/libraries/movies/collections/disney/marvel/ssu
-    - folder: /config/kometa_files/libraries/movies/collections/disney/pixar
 #    - folder: /config/kometa_files/libraries/movies/collections/disney/searchlight
     - folder: /config/kometa_files/libraries/movies/collections/dreamworks/
-    - folder: /config/kometa_files/libraries/movies/collections/dreamworks/animation
     - folder: /config/kometa_files/libraries/movies/collections/elevation
 #    - folder: /config/kometa_files/libraries/movies/collections/filmoption
 #    - folder: /config/kometa_files/libraries/movies/collections/focus_features
@@ -33,80 +27,64 @@ libraries:
     - folder: /config/kometa_files/libraries/movies/collections/illumination
 #    - folder: /config/kometa_files/libraries/movies/collections/invincible
     - folder: /config/kometa_files/libraries/movies/collections/lionsgate
-    - folder: /config/kometa_files/libraries/movies/collections/magnet
 #    - folder: /config/kometa_files/libraries/movies/collections/magnolia
+    - folder: /config/kometa_files/libraries/movies/collections/mgm
     - folder: /config/kometa_files/libraries/movies/collections/miramax
 #    - folder: /config/kometa_files/libraries/movies/collections/megenta_light
     - folder: /config/kometa_files/libraries/movies/collections/netflix
     - folder: /config/kometa_files/libraries/movies/collections/new_line
+    - folder: /config/kometa_files/libraries/movies/collections/orion
     - folder: /config/kometa_files/libraries/movies/collections/paramount
 #    - folder: /config/kometa_files/libraries/movies/collections/polygram
-    - folder: /config/kometa_files/libraries/movies/collections/prime_video
 #    - folder: /config/kometa_files/libraries/movies/collections/rlje
 #    - folder: /config/kometa_files/libraries/movies/collections/saban
 #    - folder: /config/kometa_files/libraries/movies/collections/screen_gems
 #    - folder: /config/kometa_files/libraries/movies/collections/sky
     - folder: /config/kometa_files/libraries/movies/collections/sony
-    - folder: /config/kometa_files/libraries/movies/collections/sony/animation
     - folder: /config/kometa_files/libraries/movies/collections/stx
 #    - folder: /config/kometa_files/libraries/movies/collections/sumarian
 #    - folder: /config/kometa_files/libraries/movies/collections/tristar
     - folder: /config/kometa_files/libraries/movies/collections/universal
     - folder: /config/kometa_files/libraries/movies/collections/warner_bros
 #    - folder: /config/kometa_files/libraries/movies/collections/we_go
-    - folder: /config/kometa_files/libraries/movies/collections
     metadata_files:
     - folder: /config/kometa_files/libraries/movies/metadata/a24
     - folder: /config/kometa_files/libraries/movies/metadata/appletv+
-    - folder: /config/kometa_files/libraries/movies/metadata/bluesky_animation
-    - folder: /config/kometa_files/libraries/movies/metadata/brainstorm
+    - folder: /config/kometa_files/libraries/movies/metadata/bleeker_street
     - folder: /config/kometa_files/libraries/movies/metadata/buena_vista
     - folder: /config/kometa_files/libraries/movies/metadata/columbia
     - folder: /config/kometa_files/libraries/movies/metadata/dc
-    - folder: /config/kometa_files/libraries/movies/metadata/dc/dceu
+    - folder: /config/kometa_files/libraries/movies/metadata/disney
     - folder: /config/kometa_files/libraries/movies/metadata/disney/20th_century_studios
-    - folder: /config/kometa_files/libraries/movies/metadata/disney/animation
-    - folder: /config/kometa_files/libraries/movies/metadata/disney/live_action
     - folder: /config/kometa_files/libraries/movies/metadata/disney/lucasfilm
     - folder: /config/kometa_files/libraries/movies/metadata/disney/marvel/in_association_with
     - folder: /config/kometa_files/libraries/movies/metadata/disney/marvel/marvel_studios
     - folder: /config/kometa_files/libraries/movies/metadata/disney/marvel/ssu
-    - folder: /config/kometa_files/libraries/movies/metadata/disney/pixar
     - folder: /config/kometa_files/libraries/movies/metadata/disney/searchlight
     - folder: /config/kometa_files/libraries/movies/metadata/dreamworks/
-    - folder: /config/kometa_files/libraries/movies/metadata/dreamworks/animation
     - folder: /config/kometa_files/libraries/movies/metadata/elevation
-    - folder: /config/kometa_files/libraries/movies/metadata/filmoption
     - folder: /config/kometa_files/libraries/movies/metadata/focus_features
-    - folder: /config/kometa_files/libraries/movies/metadata/foton
     - folder: /config/kometa_files/libraries/movies/metadata/fox
+    - folder: /config/kometa_files/libraries/movies/metadata/hulu
     - folder: /config/kometa_files/libraries/movies/metadata/illumination
-    - folder: /config/kometa_files/libraries/movies/metadata/invincible
-    - folder: /config/kometa_files/libraries/movies/metadata/laika
     - folder: /config/kometa_files/libraries/movies/metadata/lionsgate
-    - folder: /config/kometa_files/libraries/movies/metadata/magnet
-    - folder: /config/kometa_files/libraries/movies/metadata/magnolia
     - folder: /config/kometa_files/libraries/movies/metadata/megenta_light
+    - folder: /config/kometa_files/libraries/movies/metadata/mgm
     - folder: /config/kometa_files/libraries/movies/metadata/miramax
+    - folder: /config/kometa_files/libraries/movies/metadata/neon
     - folder: /config/kometa_files/libraries/movies/metadata/netflix
     - folder: /config/kometa_files/libraries/movies/metadata/new_line
+    - folder: /config/kometa_files/libraries/movies/metadata/orion
     - folder: /config/kometa_files/libraries/movies/metadata/paramount
-    - folder: /config/kometa_files/libraries/movies/metadata/polygram
     - folder: /config/kometa_files/libraries/movies/metadata/prime_video
     - folder: /config/kometa_files/libraries/movies/metadata/rlje
     - folder: /config/kometa_files/libraries/movies/metadata/saban
     - folder: /config/kometa_files/libraries/movies/metadata/screen_gems
-    - folder: /config/kometa_files/libraries/movies/metadata/sky
     - folder: /config/kometa_files/libraries/movies/metadata/sony
-    - folder: /config/kometa_files/libraries/movies/metadata/sony/animation
     - folder: /config/kometa_files/libraries/movies/metadata/stx
-    - folder: /config/kometa_files/libraries/movies/metadata/sumarian
-    - folder: /config/kometa_files/libraries/movies/metadata/tristar
-    - folder: /config/kometa_files/libraries/movies/metadata/tubi
     - folder: /config/kometa_files/libraries/movies/metadata/universal
     - folder: /config/kometa_files/libraries/movies/metadata/vertical
     - folder: /config/kometa_files/libraries/movies/metadata/warner_bros
-    - folder: /config/kometa_files/libraries/movies/metadata/we_go
     - folder: /config/kometa_files/libraries/movies/metadata
     overlay_files:
     - file: /config/kometa_files/libraries/movies/overlays/content_rating_us_movies.yml
@@ -197,14 +175,9 @@ libraries:
     - folder: /config/kometa_files/libraries/series/metadata/abc
     - folder: /config/kometa_files/libraries/series/metadata/amc
     - folder: /config/kometa_files/libraries/series/metadata/appletv+
-    - folder: /config/kometa_files/libraries/series/metadata/bbcone
     - folder: /config/kometa_files/libraries/series/metadata/cbs
     - folder: /config/kometa_files/libraries/series/metadata/crave
-    - folder: /config/kometa_files/libraries/series/metadata/ctv
-    - folder: /config/kometa_files/libraries/series/metadata/dc
     - folder: /config/kometa_files/libraries/series/metadata/discovery
-    - folder: /config/kometa_files/libraries/series/metadata/discovery+
-    - folder: /config/kometa_files/libraries/series/metadata/disney
     - folder: /config/kometa_files/libraries/series/metadata/disney+
     - folder: /config/kometa_files/libraries/series/metadata/disney+/marvel
     - folder: /config/kometa_files/libraries/series/metadata/disney+/marvel/mcu
@@ -214,25 +187,18 @@ libraries:
     - folder: /config/kometa_files/libraries/series/metadata/hbo
     - folder: /config/kometa_files/libraries/series/metadata/history
     - folder: /config/kometa_files/libraries/series/metadata/hulu
-    - folder: /config/kometa_files/libraries/series/metadata/investigation_discovery
     - folder: /config/kometa_files/libraries/series/metadata/max
     - folder: /config/kometa_files/libraries/series/metadata/mgm+
-    - folder: /config/kometa_files/libraries/series/metadata/national_geographic
     - folder: /config/kometa_files/libraries/series/metadata/nbc
     - folder: /config/kometa_files/libraries/series/metadata/netflix
     - folder: /config/kometa_files/libraries/series/metadata/paramount+
     - folder: /config/kometa_files/libraries/series/metadata/peacock
     - folder: /config/kometa_files/libraries/series/metadata/prime_video
-    - folder: /config/kometa_files/libraries/series/metadata/science
     - folder: /config/kometa_files/libraries/series/metadata/showtime
 #    - folder: /config/kometa_files/libraries/series/metadata/shudder
     - folder: /config/kometa_files/libraries/series/metadata/sky_atlantic
     - folder: /config/kometa_files/libraries/series/metadata/stan
     - folder: /config/kometa_files/libraries/series/metadata/starz
-    - folder: /config/kometa_files/libraries/series/metadata/syfy
-    - folder: /config/kometa_files/libraries/series/metadata/tnt
-    - folder: /config/kometa_files/libraries/series/metadata/truetv
-    - folder: /config/kometa_files/libraries/series/metadata/usa
     - folder: /config/kometa_files/libraries/series/metadata
     overlay_files:
     - file: /config/kometa_files/libraries/series/overlays/content_rating_us_shows.yml
