@@ -1,0 +1,22 @@
+# Species Collection (1995) · Set #88564 by Wikid82
+metadata:
+  movie-9348-set-88564:
+    run_definition: "movie"
+    match:
+      mapping_id: 9348
+    url_poster: "https://img.mediux.io/assets/jpg/f11e03d1-54a1-49e8-a4b0-9d4d492e4909.jpg"
+  movie-9711-set-88564:
+    run_definition: "movie"
+    match:
+      mapping_id: 9711
+    url_poster: "https://img.mediux.io/assets/jpg/8670239e-c273-4031-864b-f61d19bc9a65.jpg"
+  movie-10216-set-88564:
+    run_definition: "movie"
+    match:
+      mapping_id: 10216
+    url_poster: "https://img.mediux.io/assets/jpg/28dc3f50-f8d1-4265-b183-3d63d39431b0.jpg"
+  movie-15212-set-88564:
+    run_definition: "movie"
+    match:
+      mapping_id: 15212
+    url_poster: "https://img.mediux.io/assets/jpg/090b9185-d0a0-4bf1-9c41-e15dc377576d.jpg"
