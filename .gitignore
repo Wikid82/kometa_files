@@ -3,3 +3,6 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Local-only artwork/assets (not shared or backed up)
+images/assets/
