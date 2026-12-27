@@ -1,3 +1,14 @@
 {
- "extends": ["config:base"]
+"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests"
+ ],
+  "reviewers": ["Wikid82"],
+  "assignees": ["Wikid82"],
+  "dependencyDashboard": {
+    "enabled": true
+  },
+  "dependencyDashboardApproval": false,
+  "prCreation": "immediate"
 }
