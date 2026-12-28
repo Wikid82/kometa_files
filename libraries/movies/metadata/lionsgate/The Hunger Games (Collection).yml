@@ -1,13 +1,32 @@
+# Hunger Games: Mockingjay Set Boxset · Boxset #2178 (Set #61747, Set #61745, Set #61742)
 metadata:
-
-  70160: # The Hunger Games (2012) Poster by Pejamas on MediUX. https://mediux.io/sets/7026
-    url_poster: https://img.mediux.io/assets/original/ea23aa16-ca91-4d5f-968e-ebadefd56193.jpg
-
-  101299: # The Hunger Games: Catching Fire (2013) Poster by Pejamas on MediUX. https://mediux.io/sets/7026
-    url_poster: https://img.mediux.io/assets/original/24c944ff-598a-4a3d-aa99-feef8e965d99.jpg
-
-  131631: # The Hunger Games: Mockingjay - Part 1 (2014) Poster by Pejamas on MediUX. https://mediux.io/sets/7026
-    url_poster: https://img.mediux.io/assets/original/06b23ce7-dc6e-4014-a4b1-f4668902ea10.jpg
-
-  131634: # The Hunger Games: Mockingjay - Part 2 (2015) Poster by Pejamas on MediUX. https://mediux.io/sets/7026
-    url_poster: https://img.mediux.io/assets/original/2478bca4-73a8-49cf-a241-3ec7b925e71b.jpg
+  movie-1300968-boxset-2178:
+    run_definition: "movie"
+    match:
+      mapping_id: 1300968
+    url_poster: "https://img.mediux.io/assets/jpg/eb0c79bd-f674-496b-9b86-64b6ee92785a.jpg"
+  movie-695721-boxset-2178:
+    run_definition: "movie"
+    match:
+      mapping_id: 695721
+    url_poster: "https://img.mediux.io/assets/jpg/d20a2057-4d4e-49fa-bbfe-2f587b531489.jpg"
+  movie-70160-boxset-2178:
+    run_definition: "movie"
+    match:
+      mapping_id: 70160
+    url_poster: "https://img.mediux.io/assets/jpg/6ce9debd-c48b-4949-841b-815b6a92fed2.jpg"
+  movie-101299-boxset-2178:
+    run_definition: "movie"
+    match:
+      mapping_id: 101299
+    url_poster: "https://img.mediux.io/assets/jpg/70f4af52-5f71-42ae-aeb9-d610f3341abf.jpg"
+  movie-131631-boxset-2178:
+    run_definition: "movie"
+    match:
+      mapping_id: 131631
+    url_poster: "https://img.mediux.io/assets/jpg/a4d88040-24c2-4aeb-b937-dcd3407ce911.jpg"
+  movie-131634-boxset-2178:
+    run_definition: "movie"
+    match:
+      mapping_id: 131634
+    url_poster: "https://img.mediux.io/assets/jpg/e3f2da8b-0360-4042-bd5d-459be282cca2.jpg"
