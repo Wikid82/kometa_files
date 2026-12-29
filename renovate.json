@@ -4,7 +4,7 @@
     "config:recommended",
     "helpers:pinGitHubActionDigests"
  ],
-  "reviewers": ["Wikid82"],
+  
   "assignees": ["Wikid82"],
   "dependencyDashboard": {
     "enabled": true
