@@ -10,5 +10,17 @@
     "enabled": true
   },
   "dependencyDashboardApproval": false,
-  "prCreation": "immediate"
+  "prCreation": "immediate",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Update Docker images and digests in shell scripts",
+      "managerFilePatterns": ["/\\.sh$/"],
+      "matchStrings": [
+        "# renovate: datasource=docker\\s+(?:.*\\\\\\n)*?\\s*(?<depName>[a-zA-Z0-9./_-]+):(?<currentValue>[a-zA-Z0-9._-]+)(?:@(?<currentDigest>sha256:[a-f0-9]+))?"
+      ],
+      "datasourceTemplate": "docker",
+      "versioningTemplate": "docker"
+    }
+  ]
 }
