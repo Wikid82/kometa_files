@@ -10,6 +10,6 @@ docker run \
     --rm -it \
     -v "${KOMETA_CONFIG_DIR}:/config:rw" \
     -e TZ="${TZ}" \
-    kometateam/kometa:nightly@sha256:e6762d6a18019105f492d4a9158bde75c0e451855e6f7cc674fb15231c430f4d \
+    kometateam/kometa:nightly@sha256:9fc77e8131b453a5e63d6e3a01a60fdf057f10022b7bdae2a93c5e79f00eb879 \
     --run-libraries "TV Shows" \
     --run
