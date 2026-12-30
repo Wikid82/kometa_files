@@ -10,7 +10,7 @@ docker run \
     --rm -it \
     -v "${KOMETA_CONFIG_DIR}:/config:rw" \
     -e TZ="${TZ}" \
-    kometateam/kometa:nightly@sha256:9fc77e8131b453a5e63d6e3a01a60fdf057f10022b7bdae2a93c5e79f00eb879 \
+    kometateam/kometa:nightly@sha256:2525c1305a731628a65217c2c09cff68b785c021944da7bf71fcf61aae29230c \
     --run-libraries "Movies" \
     --delete-collections \
     --collections-only \
