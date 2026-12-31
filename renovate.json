@@ -10,6 +10,7 @@
     "enabled": true
   },
   "dependencyDashboardApproval": false,
+  "pinDigests": true,
   "semanticCommitType": "fix",
   "semanticCommitScope": "deps",
   "prCreation": "immediate",
