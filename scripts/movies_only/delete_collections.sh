@@ -10,7 +10,7 @@ docker run \
     --rm -it \
     -v "${KOMETA_CONFIG_DIR}:/config:rw" \
     -e TZ="${TZ}" \
-    kometateam/kometa:latest \
+    kometateam/kometa:v3.0.0 \
     --run-libraries "Movies" \
     --delete-collections \
     --collections-only \

@@ -10,6 +10,6 @@ docker run \
     --rm -it \
     -v "${KOMETA_CONFIG_DIR}:/config:rw" \
     -e TZ="${TZ}" \
-    kometateam/kometa:latest \
+    kometateam/kometa:v3.0.0 \
     --overlays-only \
     --run
