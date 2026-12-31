@@ -10,5 +10,5 @@ docker run \
     --rm -it \
     -v "${KOMETA_CONFIG_DIR}:/config:rw" \
     -e TZ="${TZ}" \
-    kometateam/kometa:nightly@sha256:e1f955a70466c2a4cad16bb64f14ed6f594ced04704c537685e2dbe7ddcf6c83 \
+    kometateam/kometa:latest@sha256:f0142fac62b0f77f867ef6eacf074b52ec50387b83d6c87e45c62de31064a106 \
     --run
