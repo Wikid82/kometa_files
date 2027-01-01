@@ -39,7 +39,7 @@
 
 ## Overview
 
-My files' artwork is arranged around the positioning of the overlays I use with [Kometa](https://kometa.wiki/en/latest/) 3.0+ (which supports Plex, Jellyfin, Emby, and Silo). You may prefer different overlays in different positions—feel free to use these files as a template and replace the image URLs with your preferred links. See you in the rabbit hole!
+My files' artwork is arranged around the positioning of the overlays I use with [Kometa](https://kometa.wiki/en/latest/) (which supports Plex, Jellyfin, Emby, and Silo). You may prefer different overlays in different positions—feel free to use these files as a template and replace the image URLs with your preferred links. See you in the rabbit hole!
 
 ---
 
