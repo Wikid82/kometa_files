@@ -1,88 +1,129 @@
-/* kometa_files catalog theme — adapted from awesome-list-automation */
+/* kometa_files catalog theme — GitHub dark grey + Kometa orange & green */
 
 :root {
-  --kf-accent: #0f766e;
-  --kf-accent-strong: #115e59;
-  --kf-accent-soft: rgba(15, 118, 110, 0.1);
-  --kf-accent-border: rgba(15, 118, 110, 0.35);
-  --kf-active-soft: #0f766e;
-  --kf-active-border: #0f766e;
+  --kf-orange: #f89800;
+  --kf-orange-deep: #f87000;
+  --kf-green: #00b888;
+  --kf-accent: #c25100;
+  --kf-accent-strong: #9a3f00;
+  --kf-accent-soft: rgba(248, 152, 0, 0.14);
+  --kf-accent-border: rgba(248, 152, 0, 0.48);
+  --kf-active-soft: #008f68;
+  --kf-active-border: #008f68;
   --kf-active-fg: #ffffff;
-  --kf-commented-soft: #f8fafc;
-  --kf-commented-border: #cbd5e1;
-  --kf-commented-fg: #475569;
-  --kf-mc-soft: #e0f2fe;
-  --kf-mc-border: #7dd3fc;
-  --kf-mc-fg: #075985;
-  --kf-mm-soft: #f0fdfa;
-  --kf-mm-border: #5eead4;
-  --kf-mm-fg: #115e59;
-  --kf-sc-soft: #f5f3ff;
-  --kf-sc-border: #c4b5fd;
-  --kf-sc-fg: #5b21b6;
-  --kf-sm-soft: #fef3c7;
-  --kf-sm-border: #f59e0b;
-  --kf-sm-fg: #92400e;
-  --kf-pl-soft: #ffe4e6;
-  --kf-pl-border: #fda4af;
-  --kf-pl-fg: #9f1239;
+  --kf-commented-soft: #f6f8fa;
+  --kf-commented-border: #d0d7de;
+  --kf-commented-fg: #59636e;
+  --kf-mc-soft: rgba(248, 152, 0, 0.13);
+  --kf-mc-border: rgba(217, 119, 6, 0.45);
+  --kf-mc-fg: #9a4a00;
+  --kf-mm-soft: rgba(248, 112, 0, 0.11);
+  --kf-mm-border: rgba(234, 88, 12, 0.4);
+  --kf-mm-fg: #a83c00;
+  --kf-sc-soft: rgba(0, 184, 136, 0.13);
+  --kf-sc-border: rgba(0, 143, 104, 0.42);
+  --kf-sc-fg: #006b4f;
+  --kf-sm-soft: rgba(16, 185, 129, 0.1);
+  --kf-sm-border: rgba(5, 150, 105, 0.38);
+  --kf-sm-fg: #046c4e;
+  --kf-pl-soft: rgba(210, 153, 34, 0.13);
+  --kf-pl-border: rgba(180, 125, 14, 0.42);
+  --kf-pl-fg: #7a5200;
+  --kf-btn-primary-bg: #e06500;
+  --kf-btn-primary-border: #e06500;
+  --kf-btn-primary-fg: #ffffff;
   --kf-surface: #ffffff;
-  --kf-surface-alt: #f8fafc;
-  --kf-border: #e2e8f0;
-  --kf-text: #0f172a;
-  --kf-muted: #475569;
+  --kf-surface-alt: #f6f8fa;
+  --kf-border: #d0d7de;
+  --kf-text: #1f2328;
+  --kf-muted: #59636e;
   --kf-radius: 12px;
   --kf-radius-sm: 8px;
 }
 
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #f8fafc;
-  --md-default-fg-color: #0f172a;
-  --md-primary-fg-color: #0f766e;
-  --md-typeset-a-color: #0f766e;
-  --md-accent-fg-color: #0369a1;
-  --md-footer-bg-color: #f1f5f9;
+  --md-default-bg-color: #f6f8fa;
+  --md-default-bg-color--light: rgba(246, 248, 250, 0.9);
+  --md-default-fg-color: #1f2328;
+  --md-default-fg-color--light: #59636e;
+  --md-primary-fg-color: #1f2328;
+  --md-primary-bg-color: #ffffff;
+  --md-typeset-a-color: #c25100;
+  --md-accent-fg-color: #008f68;
+  --md-footer-bg-color: #eaeef2;
+  --md-footer-bg-color--dark: #e1e6ec;
+  --md-code-bg-color: #eff1f3;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: #0f172a;
-  --md-default-bg-color--light: rgba(15, 23, 42, 0.86);
-  --md-default-fg-color: #e2e8f0;
-  --md-default-fg-color--light: #94a3b8;
-  --md-primary-fg-color: #2dd4bf;
-  --md-typeset-a-color: #2dd4bf;
-  --md-accent-fg-color: #7dd3fc;
-  --md-footer-bg-color: #0b1120;
-  --kf-accent: #2dd4bf;
-  --kf-accent-strong: #5eead4;
-  --kf-accent-soft: rgba(45, 212, 191, 0.14);
-  --kf-accent-border: rgba(45, 212, 191, 0.4);
-  --kf-active-soft: #2dd4bf;
-  --kf-active-border: #2dd4bf;
-  --kf-active-fg: #042f2e;
-  --kf-commented-soft: rgba(148, 163, 184, 0.08);
-  --kf-commented-border: #334155;
-  --kf-commented-fg: #94a3b8;
-  --kf-mc-soft: rgba(56, 189, 248, 0.16);
-  --kf-mc-border: rgba(56, 189, 248, 0.45);
-  --kf-mc-fg: #7dd3fc;
-  --kf-mm-soft: rgba(45, 212, 191, 0.14);
-  --kf-mm-border: rgba(45, 212, 191, 0.4);
-  --kf-mm-fg: #5eead4;
-  --kf-sc-soft: rgba(167, 139, 250, 0.14);
-  --kf-sc-border: rgba(167, 139, 250, 0.4);
-  --kf-sc-fg: #c4b5fd;
-  --kf-sm-soft: rgba(245, 176, 56, 0.18);
-  --kf-sm-border: rgba(245, 176, 56, 0.5);
-  --kf-sm-fg: #fbbf24;
-  --kf-pl-soft: rgba(251, 113, 133, 0.16);
-  --kf-pl-border: rgba(251, 113, 133, 0.42);
-  --kf-pl-fg: #fda4af;
-  --kf-surface: #1e293b;
-  --kf-surface-alt: #243247;
-  --kf-border: #334155;
-  --kf-text: #f1f5f9;
-  --kf-muted: #94a3b8;
+  --md-default-bg-color: #0d1117;
+  --md-default-bg-color--light: rgba(13, 17, 23, 0.9);
+  --md-default-fg-color: #e6edf3;
+  --md-default-fg-color--light: #8b949e;
+  --md-primary-fg-color: #161b22;
+  --md-primary-bg-color: #e6edf3;
+  --md-typeset-a-color: #f89800;
+  --md-accent-fg-color: #00b888;
+  --md-footer-bg-color: #010409;
+  --md-footer-bg-color--dark: #010409;
+  --md-code-bg-color: #161b22;
+  --md-code-fg-color: #e6edf3;
+  --kf-accent: #f89800;
+  --kf-accent-strong: #ffb340;
+  --kf-accent-soft: rgba(248, 152, 0, 0.14);
+  --kf-accent-border: rgba(248, 152, 0, 0.48);
+  --kf-active-soft: #00b888;
+  --kf-active-border: #00b888;
+  --kf-active-fg: #041f18;
+  --kf-commented-soft: rgba(139, 148, 158, 0.08);
+  --kf-commented-border: #30363d;
+  --kf-commented-fg: #8b949e;
+  --kf-mc-soft: rgba(248, 152, 0, 0.14);
+  --kf-mc-border: rgba(248, 152, 0, 0.45);
+  --kf-mc-fg: #ffb340;
+  --kf-mm-soft: rgba(248, 112, 0, 0.14);
+  --kf-mm-border: rgba(248, 112, 0, 0.48);
+  --kf-mm-fg: #ff944d;
+  --kf-sc-soft: rgba(0, 184, 136, 0.14);
+  --kf-sc-border: rgba(0, 184, 136, 0.45);
+  --kf-sc-fg: #34d9ac;
+  --kf-sm-soft: rgba(0, 184, 136, 0.09);
+  --kf-sm-border: rgba(52, 217, 172, 0.36);
+  --kf-sm-fg: #6ee7c6;
+  --kf-pl-soft: rgba(248, 152, 0, 0.08);
+  --kf-pl-border: rgba(210, 153, 34, 0.48);
+  --kf-pl-fg: #e3b341;
+  --kf-btn-primary-bg: #f89800;
+  --kf-btn-primary-border: #f89800;
+  --kf-btn-primary-fg: #140d00;
+  --kf-surface: #161b22;
+  --kf-surface-alt: #21262d;
+  --kf-border: #30363d;
+  --kf-text: #e6edf3;
+  --kf-muted: #8b949e;
+}
+
+.md-header {
+  border-bottom: 1px solid var(--kf-border);
+  box-shadow: none;
+}
+
+.md-header__title {
+  color: var(--kf-text);
+}
+
+[data-md-color-scheme="default"] .md-header__title {
+  color: #ffffff;
+}
+
+.md-nav__item .md-nav__link--active,
+.md-nav__link--active {
+  color: var(--kf-green);
+}
+
+[data-md-color-scheme="default"] .md-nav__item .md-nav__link--active,
+[data-md-color-scheme="default"] .md-nav__link--active {
+  color: #007a5a;
 }
 
 .md-grid {
@@ -92,6 +133,7 @@
 .md-footer {
   position: relative;
   z-index: 2;
+  border-top: 1px solid var(--kf-border);
   background-color: var(--md-default-bg-color);
 }
 
@@ -144,6 +186,7 @@
   background: var(--kf-surface);
   border: 1px solid var(--kf-border);
   border-radius: var(--kf-radius);
+  transition: border-color 0.15s ease;
 }
 
 .kf-cat-card:hover {
@@ -184,7 +227,7 @@
   border-radius: 999px;
   background: var(--kf-surface-alt);
   border: 1px solid var(--kf-border);
-  color: var(--kf-muted);
+  color: var(--kf-accent);
   white-space: nowrap;
 }
 
@@ -208,6 +251,13 @@
   font-family: inherit;
 }
 
+.kf-search-input:focus,
+.kf-select:focus {
+  outline: none;
+  border-color: var(--kf-accent);
+  box-shadow: 0 0 0 2px var(--kf-accent-soft);
+}
+
 .kf-search-input {
   flex: 1 1 16rem;
 }
@@ -229,6 +279,11 @@
   font-size: 0.7rem;
   font-weight: 600;
   cursor: pointer;
+}
+
+.kf-chip:hover {
+  border-color: var(--kf-accent-border);
+  color: var(--kf-text);
 }
 
 .kf-chip.is-active {
@@ -296,6 +351,10 @@
   content: "";
   position: absolute;
   inset: 0;
+}
+
+.kf-dir-item:hover .kf-dir-link {
+  color: var(--kf-accent) !important;
 }
 
 .kf-dir-studio {
@@ -477,10 +536,20 @@
   background: var(--kf-surface-alt);
 }
 
+.kf-btn:hover {
+  border-color: var(--kf-accent-border);
+  color: var(--kf-accent) !important;
+}
+
 .kf-btn--primary {
-  background: var(--kf-active-soft);
-  border-color: var(--kf-active-border);
-  color: var(--kf-active-fg) !important;
+  background: var(--kf-btn-primary-bg);
+  border-color: var(--kf-btn-primary-border);
+  color: var(--kf-btn-primary-fg) !important;
+}
+
+.kf-btn--primary:hover {
+  filter: brightness(1.08);
+  color: var(--kf-btn-primary-fg) !important;
 }
 
 .kf-tag {
@@ -511,6 +580,10 @@
   text-decoration: none !important;
   font-size: 0.66rem;
   color: var(--kf-muted) !important;
+}
+
+.kf-art-card:hover {
+  border-color: var(--kf-accent-border);
 }
 
 .kf-art-card img {

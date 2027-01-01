@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://github.com/Wikid82/kometa_files/actions/workflows/validate.yml"><img src="https://github.com/Wikid82/kometa_files/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
   <a href="https://github.com/Wikid82/kometa_files/actions/workflows/pages.yml"><img src="https://github.com/Wikid82/kometa_files/actions/workflows/pages.yml/badge.svg" alt="Deploy site"></a>
-  <a href="https://wikid82.github.io/kometa_files/"><img src="https://img.shields.io/badge/Catalog-Browse%20%26%20Search-0f766e" alt="Browse Catalog"></a>
+  <a href="https://wikid82.github.io/kometa_files/"><img src="https://img.shields.io/badge/Catalog-Browse%20%26%20Search-f89800" alt="Browse Catalog"></a>
 </p>
 
 <p align="center">
