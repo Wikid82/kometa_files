@@ -138,7 +138,7 @@
       </div>
     {% endset %}
     {% if "</h1>" in page.content %}
-      {{ page.content | replace("</h1>", "</h1>" ~ card_html, 1) | safe }}
+      {{ page.content | replace("</h1>", "</h1>" ~ card_html) | safe }}
     {% else %}
       {{ card_html | safe }}
       {{ page.content | safe }}

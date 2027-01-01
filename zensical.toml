@@ -7,15 +7,18 @@ repo_name = "Wikid82/kometa_files"
 extra_css = ["stylesheets/extra.css"]
 extra_javascript = ["javascripts/directory.js"]
 
-nav = [
-  { "Home" = "index.md" },
-  { "Movie Collections" = "movies-collections/index.md" },
-  { "Movie Metadata" = "movies-metadata/index.md" },
-  { "TV Collections" = "series-collections/index.md" },
-  { "TV Metadata" = "series-metadata/index.md" },
-  { "Playlists" = "playlists/index.md" },
-  { "Overlays" = "overlays/index.md" },
-]
+not_in_nav = """
+movies-collections/*.md
+!movies-collections/index.md
+movies-metadata/*.md
+!movies-metadata/index.md
+series-collections/*.md
+!series-collections/index.md
+series-metadata/*.md
+!series-metadata/index.md
+playlists/*.md
+!playlists/index.md
+"""
 
 [project.theme]
 language = "en"
@@ -23,6 +26,7 @@ custom_dir = "overrides"
 features = [
   "content.code.copy",
   "navigation.footer",
+  "navigation.indexes",
   "navigation.instant",
   "navigation.top",
   "navigation.tracking",
