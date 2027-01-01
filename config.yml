@@ -182,11 +182,13 @@ libraries:
     - folder: /config/kometa_files/libraries/series/metadata/disney+/marvel
     - folder: /config/kometa_files/libraries/series/metadata/disney+/marvel/mcu
     - folder: /config/kometa_files/libraries/series/metadata/disney+/star_wars
+    - folder: /config/kometa_files/libraries/series/metadata/epix
     - folder: /config/kometa_files/libraries/series/metadata/fox
     - folder: /config/kometa_files/libraries/series/metadata/fx
     - folder: /config/kometa_files/libraries/series/metadata/hbo
     - folder: /config/kometa_files/libraries/series/metadata/history
     - folder: /config/kometa_files/libraries/series/metadata/hulu
+    - folder: /config/kometa_files/libraries/series/metadata/investigation_discovery
     - folder: /config/kometa_files/libraries/series/metadata/max
     - folder: /config/kometa_files/libraries/series/metadata/mgm+
     - folder: /config/kometa_files/libraries/series/metadata/nbc
