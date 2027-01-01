@@ -37,11 +37,7 @@
 
 ## Overview
 
-My files' artwork is arranged around the positioning of the overlays I use. You may prefer different overlays in different positions—feel free to use these files as a template and replace the image URLs with your preferred links. See you in the rabbit hole!
-
-> [!TIP]
-> **What does `?foo=bar` do?**
-> I can't always find premade posters that I like, so sometimes I make my own. Once they're in Plex, I occasionally make little tweaks—but MediUX keeps the same URL when you replace a file in place. Appending `?foo=bar` (thanks to a mod in the Kometa Reddit for the idea) tricks Kometa's cache into treating it as a new URL and downloading the updated poster.
+My files' artwork is arranged around the positioning of the overlays I use with [Kometa](https://kometa.wiki/en/latest/) 3.0+ (which supports Plex, Jellyfin, Emby, and Silo). You may prefer different overlays in different positions—feel free to use these files as a template and replace the image URLs with your preferred links. See you in the rabbit hole!
 
 ---
 
@@ -113,7 +109,7 @@ kometa_files/
 
 ### Prerequisites
 
-- [**Plex Media Server**](https://www.plex.tv/personal-media-server/)
+- **A supported media server:** [**Plex**](https://www.plex.tv/personal-media-server/), [**Jellyfin**](https://jellyfin.org/), [**Emby**](https://emby.media/), or [**Silo**](https://siloserver.org/) (Kometa 3.0+)
 - [**Kometa**](https://kometa.wiki/en/latest/)
 - **Docker** (optional, if running Kometa via `scripts/`)
 
@@ -121,10 +117,10 @@ kometa_files/
 
 - **Pick individual files:** Reference specific YAML files directly from your own Kometa config using `custom_repo`, `git`, or `url` pointing at this repository.
 - **Use the full layout:** Clone this repo into your Kometa config folder at `/config/kometa_files` so the paths in [`config.yml`](config.yml) resolve directly. Remember that Kometa's `folder:` entries are **not recursive**, so each subfolder containing YAML files is listed explicitly.
-- **Configure secrets:** Replace every `<private>` placeholder in [`config.yml`](config.yml) with your own Plex, TMDb, and optional service credentials before running. Never commit real tokens or URLs.
+- **Configure secrets:** Replace every `<private>` placeholder in [`config.yml`](config.yml) with your own media server (the sample uses `plex:`; see the Kometa 3.0 docs for Jellyfin, Emby, and Silo `media_servers` setup), TMDb, and optional service credentials before running. Never commit real tokens or URLs.
 
 > [!WARNING]
-> The sample [`config.yml`](config.yml) enables `sync_mode: sync`, `delete_below_minimum: true`, `delete_not_scheduled: true`, and `delete_playlist: true`. Review those settings carefully before running against a live Plex library—items removed from a list or unscheduled collections/playlists will be removed from Plex.
+> The sample [`config.yml`](config.yml) enables `sync_mode: sync`, `delete_below_minimum: true`, `delete_not_scheduled: true`, and `delete_playlist: true`. Review those settings carefully before running against a live media server—items removed from a list or unscheduled collections/playlists will be removed from your server.
 
 ### Running with Helper Scripts
 
@@ -143,7 +139,7 @@ Common scripts:
 - `scripts/movies_only/` and `scripts/tvshows_only/` — Scoped variants for a single library.
 
 > [!CAUTION]
-> `scripts/delete_collections.sh`, `scripts/movies_only/delete_collections.sh`, and `scripts/tvshows_only/delete_collections.sh` pass `--delete-collections` and will remove managed collections from Plex.
+> `scripts/delete_collections.sh`, `scripts/movies_only/delete_collections.sh`, and `scripts/tvshows_only/delete_collections.sh` pass `--delete-collections` and will remove managed collections from your media server.
 
 ---
 

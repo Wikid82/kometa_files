@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidance for AI coding agents working in `kometa_files` (`Wikid82/kometa_files`) — a Kometa (`kometateam/kometa`) configuration, metadata, collection, playlist, overlay, and artwork repository for Plex `Movies` and `TV Shows` libraries.
+Guidance for AI coding agents working in `kometa_files` (`Wikid82/kometa_files`) — a Kometa (`kometateam/kometa` 3.0+) configuration, metadata, collection, playlist, overlay, and artwork repository for `Movies` and `TV Shows` libraries (Kometa 3.0+ supports Plex, Jellyfin, Emby, and Silo; the committed `config.yml` currently configures `plex:`).
 
 ## Repository Layout
 
@@ -48,7 +48,7 @@ Notes:
 All scripts in `scripts/` source `scripts/.env` (`KOMETA_CONFIG_DIR`, `TZ`) and invoke `kometateam/kometa` via Docker against `/config:rw`:
 - General: `scripts/1_run.sh`, `scripts/2_run_file.sh` (uses `FILE` env var), `scripts/3_tests.sh` (`--tests`), `scripts/collections_only.sh`, `scripts/metadata_only.sh`, `scripts/operations_only.sh`, `scripts/overlays_only.sh`, `scripts/playlists_only.sh`.
 - Scoped: `scripts/movies_only/*.sh` and `scripts/tvshows_only/*.sh` pass `--run-libraries "Movies"` or `"TV Shows"`.
-- **Do not run live Kometa scripts without explicit user confirmation** — `config.yml` sets `sync_mode: sync`, `delete_below_minimum: true`, `delete_not_scheduled: true`, and `delete_playlist: true`, so runs modify Plex live. `scripts/**/delete_collections.sh` are explicitly destructive.
+- **Do not run live Kometa scripts without explicit user confirmation** — `config.yml` sets `sync_mode: sync`, `delete_below_minimum: true`, `delete_not_scheduled: true`, and `delete_playlist: true`, so runs modify your live media server (`plex:` in the committed `config.yml`). `scripts/**/delete_collections.sh` are explicitly destructive.
 - Quirk: `scripts/movies_only/2_run_file.sh` hardcodes `--run-files "Movies.yml|MovieCharts"` instead of `"${FILE}"` (unlike `scripts/2_run_file.sh` and `scripts/tvshows_only/2_run_file.sh`).
 
 ## Editing Conventions
@@ -84,10 +84,9 @@ All scripts in `scripts/` source `scripts/.env` (`KOMETA_CONFIG_DIR`, `TZ`) and 
 ### Playlists (`playlists/`)
 - Top-level `playlists:` map using `imdb_list`, `tmdb_list`, or `plex_search`, typically with `sync_mode: sync`, `libraries: Movies, TV Shows`, `sync_to_users: all`, and `url_poster:`.
 
-### Artwork URLs & Cache-Busting
+### Artwork URLs
 - External posters/backgrounds mostly come from `img.mediux.io`, `image.tmdb.org`, and `theposterdb.com`.
 - Repo-hosted artwork lives in `images/` and is referenced via `https://raw.githubusercontent.com/Wikid82/kometa_files/refs/heads/main/images/...` (URL-encode spaces and braces). Never commit files under `images/assets/`.
-- As documented in `README.md`, MediUX keeps the same URL when an image is replaced in place; append `?foo=bar` to bust Kometa's poster cache when needed.
 
 ### Shell Scripts, Renovate & Commits
 - Every `scripts/**/*.sh` file has a `# renovate: datasource=docker` comment immediately above `docker run ... kometateam/kometa:<tag>@sha256:<digest>`. Keep that comment and multi-line formatting intact so the regex in `renovate.json` continues matching.
