@@ -3,6 +3,8 @@
 
 <p align="center">
   <a href="https://github.com/Wikid82/kometa_files/actions/workflows/validate.yml"><img src="https://github.com/Wikid82/kometa_files/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
+  <a href="https://github.com/Wikid82/kometa_files/actions/workflows/pages.yml"><img src="https://github.com/Wikid82/kometa_files/actions/workflows/pages.yml/badge.svg" alt="Deploy site"></a>
+  <a href="https://wikid82.github.io/kometa_files/"><img src="https://img.shields.io/badge/Catalog-Browse%20%26%20Search-0f766e" alt="Browse Catalog"></a>
 </p>
 
 <p align="center">
@@ -43,6 +45,7 @@ My files' artwork is arranged around the positioning of the overlays I use with 
 
 ## Features
 
+- Browse the searchable catalog on [GitHub Pages](https://wikid82.github.io/kometa_files/) (auto-generated from the repo YAML files via [Zensical](https://zensical.org/)).
 - Prebuilt [Kometa](https://kometa.wiki/en/latest/) collection, metadata, overlay, and playlist files organized by studio/network.
 - Matching custom poster sets (as much as possible) alongside collection artwork.
 - Cross-library franchises like MonsterVerse and Lord of the Rings have corresponding TV Shows collections so related media is easy to browse together.
@@ -75,6 +78,7 @@ kometa_files/
 │   ├── scripts/
 │   │   └── check_config_paths.py   # Verifies config.yml paths exist in git
 │   └── workflows/
+│       ├── pages.yml               # Builds and deploys the Zensical catalog to GitHub Pages
 │       ├── validate.yml            # Schema and config path checks on push/PR
 │       └── triage.yml              # Issue and PR assignment
 ├── .vscode/
@@ -82,6 +86,7 @@ kometa_files/
 │   ├── kometa-metadata.schema.json # Structural schema for metadata files
 │   ├── settings.json               # Wires schema validation in VS Code
 │   └── validate_metadata.py        # CLI sweep of all metadata YAML files
+├── docs/                           # Zensical home page, CSS, and client-side search JS (generated pages are gitignored)
 ├── images/                         # Self-hosted .webp artwork (images/assets/ is gitignored)
 ├── libraries/
 │   ├── movies/
@@ -92,14 +97,18 @@ kometa_files/
 │       ├── collections/
 │       ├── metadata/
 │       └── overlays/
+├── overrides/                      # Zensical template overrides
 ├── playlists/                      # Cross-library playlist definitions
 ├── poster_template/                # .pcraft, .psd, and preview PNG templates
 ├── scripts/                        # Docker helper scripts (.env is gitignored)
 │   ├── .env.example
+│   ├── generate_catalog.py         # Generates Zensical pages and search index JSON
 │   ├── movies_only/
 │   └── tvshows_only/
 ├── config.yml                      # Sample Kometa config (secrets redacted as <private>)
 ├── renovate.json                   # Dependency and Docker digest pinning
+├── requirements.txt                # Zensical and PyYAML pins for site builds
+├── zensical.toml                   # Zensical site configuration
 └── README.md
 ```
 
@@ -152,6 +161,14 @@ Before opening a pull request, run the same checks used by CI (requires Python 3
 ```sh
 python3 .vscode/validate_metadata.py
 python3 .github/scripts/check_config_paths.py
+```
+
+To preview the searchable GitHub Pages catalog locally:
+
+```sh
+pip install -r requirements.txt
+python3 scripts/generate_catalog.py
+zensical serve
 ```
 
 ---

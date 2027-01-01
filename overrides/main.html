@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block htmltitle %}
+  {% set is_home = (page.url | default("")) in ["", "/", "index.html"] %}
+  {% if is_home %}
+    <title>{{ config.site_name | e }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
+
+{% macro status_badge(status) -%}
+  {%- if status == "active" -%}
+    <span class="kf-badge kf-badge--active"><span class="kf-badge-dot" aria-hidden="true"></span>Active</span>
+  {%- else -%}
+    <span class="kf-badge kf-badge--commented" title="Folder is commented out in config.yml"><span class="kf-badge-dot" aria-hidden="true"></span>Commented</span>
+  {%- endif -%}
+{%- endmacro %}
+
+{% block content %}
+  {% set cur_url = page.url | default("") %}
+  {% set is_home = cur_url in ["", "/", "index.html"] %}
+
+  {% if is_home %}
+    <div class="kf-home">
+      <h1 id="home">{{ config.site_name | e }}</h1>
+      <p class="kf-lead">{{ config.site_description | e }}</p>
+
+      <div class="kf-stats" data-kf-stats aria-label="Catalog summary">
+        <span class="kf-stat">Loading catalog&hellip;</span>
+      </div>
+
+      <h2 id="categories">Categories</h2>
+      <div class="kf-cat-grid" data-kf-categories></div>
+
+      <h2 id="catalog">Browse &amp; Search</h2>
+      <div data-kf-directory data-catalog-url="{{ 'data/catalog.json' | url }}">
+        <div class="kf-toolbar">
+          <input
+            class="kf-search-input"
+            type="search"
+            data-kf-search
+            placeholder="Filter by title, studio, TMDB/IMDb/MediUX ID, builder, or path..."
+            aria-label="Filter catalog entries"
+          >
+          <select class="kf-select" data-kf-studio aria-label="Filter by studio or network">
+            <option value="all">All studios / networks</option>
+          </select>
+          <select class="kf-select" data-kf-status aria-label="Filter by config.yml status">
+            <option value="all">All statuses</option>
+            <option value="active">Active in config.yml</option>
+            <option value="commented">Commented out</option>
+          </select>
+          <span class="kf-result-count" data-kf-count aria-live="polite"></span>
+        </div>
+
+        <div class="kf-chips" role="group" aria-label="Filter by category">
+          <button type="button" class="kf-chip is-active" data-kf-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="kf-chip" data-kf-filter="movies-collections" aria-pressed="false">Movie Collections</button>
+          <button type="button" class="kf-chip" data-kf-filter="movies-metadata" aria-pressed="false">Movie Metadata</button>
+          <button type="button" class="kf-chip" data-kf-filter="series-collections" aria-pressed="false">TV Collections</button>
+          <button type="button" class="kf-chip" data-kf-filter="series-metadata" aria-pressed="false">TV Metadata</button>
+          <button type="button" class="kf-chip" data-kf-filter="playlists" aria-pressed="false">Playlists</button>
+        </div>
+
+        <ul class="kf-dir-list" data-kf-list></ul>
+
+        <div class="kf-more-wrap" data-kf-more-wrap hidden>
+          <button type="button" class="kf-more-btn" data-kf-more></button>
+        </div>
+
+        <div class="kf-empty" data-kf-empty hidden>
+          <strong>No matching entries</strong>
+          <p>Try a broader keyword or reset the active filters.</p>
+          <button type="button" class="kf-reset-btn" data-kf-reset>Reset filters</button>
+        </div>
+
+        <div class="kf-empty" data-kf-error hidden>
+          <strong>Could not load catalog index</strong>
+          <p>Use the category pages in the sidebar or the top search bar instead.</p>
+        </div>
+
+        <noscript>
+          <p>JavaScript is disabled. Browse the static category indexes:</p>
+          <ul>
+            <li><a href="{{ 'movies-collections/' | url }}">Movie Collections</a></li>
+            <li><a href="{{ 'movies-metadata/' | url }}">Movie Metadata</a></li>
+            <li><a href="{{ 'series-collections/' | url }}">TV Collections</a></li>
+            <li><a href="{{ 'series-metadata/' | url }}">TV Metadata</a></li>
+            <li><a href="{{ 'playlists/' | url }}">Playlists</a></li>
+            <li><a href="{{ 'overlays/' | url }}">Overlays</a></li>
+          </ul>
+        </noscript>
+      </div>
+    </div>
+
+  {% elif page.meta and page.meta.kind == "entry" %}
+    {% set card_html %}
+      <div class="kf-entry-card">
+        <div class="kf-entry-facts">
+          <div>
+            <span class="kf-fact-label">Type</span>
+            <span class="kf-badge kf-badge--{{ page.meta.section | e }}">{{ page.meta.section_label | e }}</span>
+          </div>
+          <div>
+            <span class="kf-fact-label">Studio / Network</span>
+            <span class="kf-fact-value">{{ page.meta.studio | e }}</span>
+          </div>
+          <div>
+            <span class="kf-fact-label">config.yml Status</span>
+            {{ status_badge(page.meta.status) }}
+          </div>
+          <div>
+            <span class="kf-fact-label">Details</span>
+            <span class="kf-fact-value">{{ page.meta.summary | e }}</span>
+          </div>
+        </div>
+        <div class="kf-entry-footer">
+          <div class="kf-entry-actions">
+            {% if page.meta.github_url %}
+              <a class="kf-btn kf-btn--primary" href="{{ page.meta.github_url | e }}" target="_blank" rel="noopener noreferrer">View on GitHub &#8599;</a>
+            {% endif %}
+            {% if page.meta.raw_url %}
+              <a class="kf-btn" href="{{ page.meta.raw_url | e }}" target="_blank" rel="noopener noreferrer">Raw YAML &#8599;</a>
+            {% endif %}
+            {% if page.meta.source_url %}
+              <a class="kf-btn" href="{{ page.meta.source_url | e }}" target="_blank" rel="noopener noreferrer">{{ page.meta.source_label | default("Source") | e }} &#8599;</a>
+            {% endif %}
+          </div>
+          {% if page.meta.tags %}
+            <div class="kf-entry-tags" aria-label="Tags">
+              {% for tag in page.meta.tags %}
+                <span class="kf-tag">{{ tag | e }}</span>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    {% endset %}
+    {% if "</h1>" in page.content %}
+      {{ page.content | replace("</h1>", "</h1>" ~ card_html, 1) | safe }}
+    {% else %}
+      {{ card_html | safe }}
+      {{ page.content | safe }}
+    {% endif %}
+
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

@@ -1,0 +1,65 @@
+[project]
+site_name = "kometa_files"
+site_description = "Searchable catalog of Kometa 3.0+ collections, metadata, overlays, playlists, and custom artwork for Plex, Jellyfin, Emby, and Silo."
+site_url = "https://wikid82.github.io/kometa_files/"
+repo_url = "https://github.com/Wikid82/kometa_files"
+repo_name = "Wikid82/kometa_files"
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/directory.js"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Movie Collections" = "movies-collections/index.md" },
+  { "Movie Metadata" = "movies-metadata/index.md" },
+  { "TV Collections" = "series-collections/index.md" },
+  { "TV Metadata" = "series-metadata/index.md" },
+  { "Playlists" = "playlists/index.md" },
+  { "Overlays" = "overlays/index.md" },
+]
+
+[project.theme]
+language = "en"
+custom_dir = "overrides"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.instant",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+toc.permalink = true
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/Wikid82/kometa_files"
+name = "GitHub"

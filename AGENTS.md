@@ -14,7 +14,8 @@ Guidance for AI coding agents working in `kometa_files` (`Wikid82/kometa_files`)
 - `poster_template/` — ArtCraft (`.pcraft`), Photoshop (`.psd`), and preview PNG templates aligned to the overlay layout.
 - `scripts/` — Docker runner shell scripts (root, `movies_only/`, and `tvshows_only/`). Local `scripts/.env` is gitignored; see `scripts/.env.example`.
 - `.vscode/` — `kometa-metadata.schema.json`, `validate_metadata.py`, and Red Hat YAML schema wiring (`libraries/*/metadata/**/*.yml`).
-- `.github/` — CI workflow (`workflows/validate.yml`), issue/PR triage workflow (`workflows/triage.yml`), `scripts/check_config_paths.py`, `validate-matcher.json`, and issue templates.
+- `.github/` — CI workflow (`workflows/validate.yml`), GitHub Pages deploy workflow (`workflows/pages.yml`), issue/PR triage workflow (`workflows/triage.yml`), `scripts/check_config_paths.py`, `validate-matcher.json`, and issue templates.
+- `zensical.toml`, `requirements.txt`, `overrides/`, `docs/`, and `scripts/generate_catalog.py` — Zensical-powered searchable GitHub Pages catalog generated directly from repo YAML files at build time. Generated subdirectories under `docs/` (`data/`, `movies-*`, `series-*`, `playlists/`, `overlays/`) and `site/` are gitignored; do not commit generated catalog pages.
 - `renovate.json` — Renovate config pinning GitHub Action and Docker digests, with a regex custom manager updating `kometateam/kometa` references in `*.sh` scripts.
 - `.claude/settings.json` — Worktree and attribution settings for Claude tooling.
 
@@ -37,6 +38,9 @@ for pattern in ("config.yml", "libraries/*/collections/**/*.yml", "libraries/*/o
         yaml.safe_load(p.read_text(encoding="utf-8"))
 print("YAML parse OK")
 '
+
+# 4. Regenerate the local Zensical catalog (gitignored output under docs/)
+python3 scripts/generate_catalog.py
 ```
 
 Notes:

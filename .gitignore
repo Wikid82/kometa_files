@@ -6,3 +6,13 @@ __pycache__/
 
 # Local-only artwork/assets (not shared or backed up)
 images/assets/
+
+# Generated Zensical catalog (built by scripts/generate_catalog.py)
+site/
+docs/data/
+docs/movies-collections/
+docs/movies-metadata/
+docs/series-collections/
+docs/series-metadata/
+docs/playlists/
+docs/overlays/

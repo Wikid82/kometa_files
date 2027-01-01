@@ -1,0 +1,4 @@
+# Site build
+zensical==0.1.8
+# Catalog generator (scripts/generate_catalog.py)
+PyYAML==6.0.5
