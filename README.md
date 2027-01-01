@@ -39,7 +39,7 @@
 
 ## Overview
 
-My files' artwork is arranged around the positioning of the overlays I use with [Kometa](https://kometa.wiki/en/latest/) (which supports Plex, Jellyfin, Emby, and Silo). You may prefer different overlays in different positions—feel free to use these files as a template and replace the image URLs with your preferred links. See you in the rabbit hole!
+My files' artwork is arranged around the positioning of the overlays I use with [Kometa](https://kometa.wiki/en/latest/). The collection and metadata YAML files work with any version of Kometa; starting with Kometa 3.0+, they are no longer Plex-exclusive (Jellyfin, Emby, and Silo are supported too). You may prefer different overlays in different positions—feel free to use these files as a template and replace the image URLs with your preferred links. See you in the rabbit hole!
 
 ---
 
@@ -118,7 +118,7 @@ kometa_files/
 
 ### Prerequisites
 
-- **A supported media server:** [**Plex**](https://www.plex.tv/personal-media-server/), [**Jellyfin**](https://jellyfin.org/), [**Emby**](https://emby.media/), or [**Silo**](https://siloserver.org/) (Kometa 3.0+)
+- **A supported media server:** [**Plex**](https://www.plex.tv/personal-media-server/), [**Jellyfin**](https://jellyfin.org/), [**Emby**](https://emby.media/), or [**Silo**](https://siloserver.org/) *(Jellyfin, Emby, and Silo require Kometa 3.0+)*
 - [**Kometa**](https://kometa.wiki/en/latest/)
 - **Docker** (optional, if running Kometa via `scripts/`)
 

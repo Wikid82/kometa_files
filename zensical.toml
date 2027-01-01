@@ -1,6 +1,6 @@
 [project]
 site_name = "kometa_files"
-site_description = "Searchable catalog of Kometa 3.0+ collections, metadata, overlays, playlists, and custom artwork for Plex, Jellyfin, Emby, and Silo."
+site_description = "Searchable catalog of Kometa collections, metadata, overlays, playlists, and custom artwork for Plex, Jellyfin, Emby, and Silo (via Kometa 3.0+)."
 site_url = "https://wikid82.github.io/kometa_files/"
 repo_url = "https://github.com/Wikid82/kometa_files"
 repo_name = "Wikid82/kometa_files"

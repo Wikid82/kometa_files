@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidance for AI coding agents working in `kometa_files` (`Wikid82/kometa_files`) — a Kometa (`kometateam/kometa` 3.0+) configuration, metadata, collection, playlist, overlay, and artwork repository for `Movies` and `TV Shows` libraries (Kometa 3.0+ supports Plex, Jellyfin, Emby, and Silo; the committed `config.yml` currently configures `plex:`).
+Guidance for AI coding agents working in `kometa_files` (`Wikid82/kometa_files`) — a Kometa (`kometateam/kometa`) configuration, metadata, collection, playlist, overlay, and artwork repository for `Movies` and `TV Shows` libraries (collection and metadata YAML files work with any Kometa version; Kometa 3.0+ added Jellyfin, Emby, and Silo support alongside Plex, and the committed `config.yml` currently configures `plex:`).
 
 ## Repository Layout
 
