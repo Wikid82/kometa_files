@@ -9,6 +9,11 @@
   {% endif %}
 {% endblock %}
 
+{% block extrahead %}
+  {{ super() }}
+  <meta name="google-site-verification" content="-Q9zhb-k-QAgnvZfzSvS5oHVkHibOiDS9A2T73A-SeY">
+{% endblock %}
+
 {% macro status_badge(status) -%}
   {%- if status == "active" -%}
     <span class="kf-badge kf-badge--active"><span class="kf-badge-dot" aria-hidden="true"></span>Active</span>
