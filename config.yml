@@ -109,7 +109,6 @@ libraries:
       mass_originally_available_update:
       - tmdb
       #- mdb_digital
-      - 1900-01-01
       mass_critic_rating_update:
       - plex_tomatoes
       - 1.0
@@ -225,7 +224,6 @@ libraries:
       - tmdb
       mass_originally_available_update:
       - tmdb
-      - 2024-10-07
       mass_critic_rating_update:
       - mdb_tomatoes
       - 1.0
